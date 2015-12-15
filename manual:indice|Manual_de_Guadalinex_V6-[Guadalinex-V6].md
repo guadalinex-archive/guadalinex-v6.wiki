@@ -63,8 +63,8 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
    * [¿Qué es la BIOS?, ¿Cómo acceder?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:3-_¿Cómo_instalo_mi_Guadalinex_V6?:¿Qué_es_la_BIOS?,_¿Cómo_acceder?.-%5BGuadalinex-V6%5D)
    * [Demostración de Guadalinex.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:3-_¿Cómo_instalo_mi_Guadalinex_V6?:Demostración_de_Guadalinex.-%5BGuadalinex-V6%5D) 
    * [Menú inicial del CD live.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:3-_¿Cómo_instalo_mi_Guadalinex_V6?:Menú_inicial_del_CD_live.-%5BGuadalinex-V6%5D)
-   * [Instalación en un equipo que no tiene ningún sistema operativo.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:3-_¿Cómo_instalo_mi_Guadalinex_V6?:Instalación_en_un_equipo_que_no_tiene_ningún_sistema_operativo.-%5BGuadalinex-V6%5D)
-   * [Instalación en un equipo con más de un sistema operativo.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:3-_¿Cómo_instalo_mi_Guadalinex_V6?:Instalación_en_un_equipo_con_más_de_un_sistema_operativo.-%5BGuadalinex-V6%5D)
+   * [Instalación en un equipo que no tiene ningún sistema operativo.](https://github.com/junta-de-andalucia/guadalinex-v6/wiki/instalacion_en_un_equipo_que_no_tiene_ningun_sistema_operativo-%5BGuadalinex-V6%5D)
+   * [Instalación en un equipo con más de un sistema operativo.](https://github.com/junta-de-andalucia/guadalinex-v6/wiki/instalacion_en_un_equipo_con_mas_de_un_sistema_operativo-%5BGuadalinex-V6%5D)
    * [Asistente de migración (AMIGU).](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:3-_¿Cómo_instalo_mi_Guadalinex_V6?:Asistente_de_migración_(AMIGU).-%5BGuadalinex-V6%5D)
 
  4- ¿Cómo doy un paseo por el escritorio?. 
