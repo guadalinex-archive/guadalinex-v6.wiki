@@ -1,4 +1,4 @@
-Por cada versión, se pasarán las pruebas definidas en [Test de calidad]] y se relacionarán aquí los resultados de cada test.
+Por cada versión, se pasarán las pruebas definidas en [Test de calidad](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Test_de_calidad-%5BGuadalinex-V6%5D) y se relacionarán aquí los resultados de cada test.
 
 | Version | Fecha Version | Fecha Test | Responsable | Control de Errores | Fecha Validación |
 |---|---|---|---|---|---|
