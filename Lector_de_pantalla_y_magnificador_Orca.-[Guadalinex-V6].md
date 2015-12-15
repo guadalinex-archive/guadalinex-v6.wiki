@@ -27,7 +27,7 @@ Las personas con deficiencias visuales o ceguera tienen problemas para leer text
 
 Orca incorpora dos herramientas para ayudar en este tipo de deficiencias:
 
-    *** Lector de pantalla** : permite acceso no visual a los programas en el escritorio usando voz y salida Braille. Describe la información de la pantalla como voz  o la muestra en un lector de Braille. Sólo pueden traducir información basada en texto. Los gráficos se pueden traducir si existe un texto alternativo que describa las imágenes. 
+* **Lector de pantalla** : permite acceso no visual a los programas en el escritorio usando voz y salida Braille. Describe la información de la pantalla como voz  o la muestra en un lector de Braille. Sólo pueden traducir información basada en texto. Los gráficos se pueden traducir si existe un texto alternativo que describa las imágenes. 
 
 Para poder activar el lector de pantalla y configurar sus opciones, tienes que hacer clic en el botón de *Preferencias* de la ventana principal de Orca, y escoger la pestaña *Voz*.
 
@@ -66,7 +66,7 @@ En la ventana que se abre, debes marcar las casillas de verificación de las opc
 
 {manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad:pantalla_braille.jpg|Pantalla Braille}}
 
-  ***  Magnificador** : proporciona seguimiento automático de una lupa y magnificación a pantalla completa para ayudar a los usuarios con deficiencias visuales. Si lo usas serás capaz de controlar qué parte de la pantalla del equipo quieres agrandar y puedes mover el foco para ver diferentes áreas de la pantalla. 
+  * **Magnificador** : proporciona seguimiento automático de una lupa y magnificación a pantalla completa para ayudar a los usuarios con deficiencias visuales. Si lo usas serás capaz de controlar qué parte de la pantalla del equipo quieres agrandar y puedes mover el foco para ver diferentes áreas de la pantalla. 
 
 Para configurar el magnificador, tienes que hacer clic en el botón *Preferencias* y entrar en la pestaña *Magnificador*.
 
