@@ -25,8 +25,8 @@ OpenOffice Calc es como llamamos en Guadalinex a un programa, que se se utiliza,
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------
 Para más información sobre el programa de hojas de cálculo OpenOffice Calc:
 
-http:www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view
+[http:www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view](http:es.wikipedia.org/wiki/Calc)
 
-http:es.wikipedia.org/wiki/Calc
+[http:es.wikipedia.org/wiki/Calc](http:es.wikipedia.org/wiki/Calc)
 
-http:www.openoffice.org/product/calc.html
+[http:www.openoffice.org/product/calc.html](http:www.openoffice.org/product/calc.html)
