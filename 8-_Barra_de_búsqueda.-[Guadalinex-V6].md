@@ -1,0 +1,8 @@
+ 8- Barra de búsqueda 
+=
+
+Tu navegador te permite hacer búsquedas de texto dentro del contenido de una página, esto quiere decir, que cuenta con un buscador en el que tú tecleas una palabra o frase y te la busca dentro del texto de la página. Esta barra de búsqueda, con forma de recuadro blanco precedido de la palabra *Encontrar* está situada en la parte inferior izquierda de la página, sobre la barra de estado, pero tienes que seleccionarla en el menú *Editar* de la barra de menús y después eligiendo la opción *Buscar*. También aparece pulsando las teclas Ctrl+F.
+
+{manual:buscar.jpg|Menú buscar}}          
+
+{manual:encontrar.jpg|Barra búsqueda}}
