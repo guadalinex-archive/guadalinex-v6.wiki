@@ -51,7 +51,7 @@ Para descargar esta versión, dirígete a la [página principal de Guadalinex] (
  * Versión Definitiva
    * [Guadalinex V6 edición DVD completa (incluye suplementos para Guadalinex V6 y Software Libre para Windows) ] (http:www.guadalinex.org/descargador/index.php?nombre=guadalinex-v6-desktop-final.iso)
    * [ Guadalinex V6 edición DVD (sin suplementos)] (http:www.guadalinex.org/descargador/index.php?nombre=guadalinex-v6-desktop-final-distribucion-solo.iso)
-   * [Guadalinex V6 edición CD ](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/_http:www.guadalinex.org/descargador/index.php?nombre=guadalinex-v6-desktop-cd.iso|_Guadalinex_V6_edición_CD_-%5BGuadalinex-V6%5D)
+   * [Guadalinex V6 edición CD ](http:www.guadalinex.org/descargador/index.php?nombre=guadalinex-v6-desktop-cd.iso|_Guadalinex_V6_edición_CD_-%5BGuadalinex-V6%5D)
    * [Suplementos para Guadalinex V6 ](http:www.guadalinex.org/descargador/index.php?nombre=guadalinex-v6-suplemento.iso|_Suplementos_para_Guadalinex_V6_-%5BGuadalinex-V6%5D)
    * [Software Libre para Windows ](http:www.guadalinex.org/descargador/index.php?nombre=aplicaciones-libres-windows.iso|_Software_Libre_para_Windows_-%5BGuadalinex-V6%5D)
 
