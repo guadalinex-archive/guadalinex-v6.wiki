@@ -30,12 +30,12 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  1- Conoce el Software Libre. 
 ==
-   * [¿Qué es?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:1-_Conoce_el_Software_Libre:¿Qué_es?.-%5BGuadalinex-V6%5D)
-   * [¿Qué no es?](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:1-_Conoce_el_software_libre:¿Qué_no_es?-%5BGuadalinex-V6%5D)
-   * [Ventajas de usar Software Libre.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:1-_Conoce_el_Software_Libre:Ventajas_de_usar_Software_Libre.-%5BGuadalinex-V6%5D)
-   * [¿Inconvenientes?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:1-_Conoce_el_Software_Libre:¿Inconvenientes?.-%5BGuadalinex-V6%5D)
-   * [Distribuciones.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:1-_Conoce_el_Software_Libre:Distribuciones.-%5BGuadalinex-V6%5D)
-   * [Licencias.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:1-_Conoce_el_Software_Libre:Licencias.-%5BGuadalinex-V6%5D)
+   * [¿Qué es?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/1-_Conoce_el_Software_Libre:¿Qué_es?.-%5BGuadalinex-V6%5D)
+   * [¿Qué no es?](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/1-_Conoce_el_software_libre:¿Qué_no_es?-%5BGuadalinex-V6%5D)
+   * [Ventajas de usar Software Libre.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/1-_Conoce_el_Software_Libre:Ventajas_de_usar_Software_Libre.-%5BGuadalinex-V6%5D)
+   * [¿Inconvenientes?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/1-_Conoce_el_Software_Libre:¿Inconvenientes?.-%5BGuadalinex-V6%5D)
+   * [Distribuciones.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/1-_Conoce_el_Software_Libre:Distribuciones.-%5BGuadalinex-V6%5D)
+   * [Licencias.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/1-_Conoce_el_Software_Libre:Licencias.-%5BGuadalinex-V6%5D)
 
  2- ¿Cómo surgió Guadalinex?. 
 ==
@@ -58,22 +58,22 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  3- ¿Cómo instalo mi Guadalinex V.6?. 
 ==
-   * [¿Cómo conseguirlo?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:3-_¿Cómo_instalo_mi_Guadalinex_V6?:¿Cómo_conseguirlo?.-%5BGuadalinex-V6%5D)
-   * [Disco live.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:3-_¿Cómo_instalo_mi_Guadalinex_V6?:Disco_live.-%5BGuadalinex-V6%5D)
-   * [¿Qué es la BIOS?, ¿Cómo acceder?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:3-_¿Cómo_instalo_mi_Guadalinex_V6?:¿Qué_es_la_BIOS?,_¿Cómo_acceder?.-%5BGuadalinex-V6%5D)
-   * [Demostración de Guadalinex.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:3-_¿Cómo_instalo_mi_Guadalinex_V6?:Demostración_de_Guadalinex.-%5BGuadalinex-V6%5D) 
-   * [Menú inicial del CD live.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:3-_¿Cómo_instalo_mi_Guadalinex_V6?:Menú_inicial_del_CD_live.-%5BGuadalinex-V6%5D)
+   * [¿Cómo conseguirlo?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/3-_¿Cómo_instalo_mi_Guadalinex_V6?:¿Cómo_conseguirlo?.-%5BGuadalinex-V6%5D)
+   * [Disco live.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/3-_¿Cómo_instalo_mi_Guadalinex_V6?:Disco_live.-%5BGuadalinex-V6%5D)
+   * [¿Qué es la BIOS?, ¿Cómo acceder?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/3-_¿Cómo_instalo_mi_Guadalinex_V6?:¿Qué_es_la_BIOS?,_¿Cómo_acceder?.-%5BGuadalinex-V6%5D)
+   * [Demostración de Guadalinex.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/3-_¿Cómo_instalo_mi_Guadalinex_V6?:Demostración_de_Guadalinex.-%5BGuadalinex-V6%5D) 
+   * [Menú inicial del CD live.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/3-_¿Cómo_instalo_mi_Guadalinex_V6?:Menú_inicial_del_CD_live.-%5BGuadalinex-V6%5D)
    * [Instalación en un equipo que no tiene ningún sistema operativo.](https://github.com/junta-de-andalucia/guadalinex-v6/wiki/instalacion_en_un_equipo_que_no_tiene_ningun_sistema_operativo-%5BGuadalinex-V6%5D)
    * [Instalación en un equipo con más de un sistema operativo.](https://github.com/junta-de-andalucia/guadalinex-v6/wiki/instalacion_en_un_equipo_con_mas_de_un_sistema_operativo-%5BGuadalinex-V6%5D)
-   * [Asistente de migración (AMIGU).](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:3-_¿Cómo_instalo_mi_Guadalinex_V6?:Asistente_de_migración_(AMIGU).-%5BGuadalinex-V6%5D)
+   * [Asistente de migración (AMIGU).](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/3-_¿Cómo_instalo_mi_Guadalinex_V6?:Asistente_de_migración_(AMIGU).-%5BGuadalinex-V6%5D)
 
  4- ¿Cómo doy un paseo por el escritorio?. 
 ==
-   * [Un paseo por el escritorio.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:4-_¿Cómo_doy_un_paseo_por_el_escritorio?:Un_paseo_por_el_escritorio.-%5BGuadalinex-V6%5D)
-   * [Panel superior.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:4-_¿Cómo_doy_un_paseo_por_el_escritorio?:Panel_superior.-%5BGuadalinex-V6%5D)
-   * [Panel inferior.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:4-_¿Cómo_doy_un_paseo_por_el_escritorio?:Panel_inferior.-%5BGuadalinex-V6%5D)
-   * [Parte central del escritorio.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:4-_¿Cómo_doy_un_paseo_por_el_escritorio?:Parte_central_del_escritorio.-%5BGuadalinex-V6%5D)
-   * [Personaliza tu fondo de escritorio.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:4-_¿Cómo_doy_un_paseo_por_el_escritorio?:Personaliza_tu_fondo_de_escritorio.-%5BGuadalinex-V6%5D)
+   * [Un paseo por el escritorio.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Un_paseo_por_el_escritorio.-%5BGuadalinex-V6%5D)
+   * [Panel superior.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Panel_superior.-%5BGuadalinex-V6%5D)
+   * [Panel inferior.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Panel_inferior.-%5BGuadalinex-V6%5D)
+   * [Parte central del escritorio.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Parte_central_del_escritorio.-%5BGuadalinex-V6%5D)
+   * [Personaliza tu fondo de escritorio.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Personaliza_tu_fondo_de_escritorio.-%5BGuadalinex-V6%5D)
   
 
 
@@ -132,12 +132,12 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
  7- ¿Cómo manejo y organizo mis archivos y carpetas?. 
 ==
 
-   * [Personaliza tu administrador de archivos Nautilus](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:7-_¿Cómo_manejo_y_organizo_mis_archivos_y_carpetas?:Personaliza_tu_administrador_de_archivos_Nautilus-%5BGuadalinex-V6%5D).
-   * [Entorno de tu administrador de archivos Nautilus.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:7-_¿Cómo_manejo_y_organizo_mis_archivos_y_carpetas?:Entorno_de_tu_administrador_de_archivos_Nautilus.-%5BGuadalinex-V6%5D).
-   * [Archivos o ficheros.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:7-_¿Cómo_manejo_y_organizo_mis_archivos_y_carpetas?:Archivos_o_ficheros.-%5BGuadalinex-V6%5D).
-   * [Carpetas y directorios.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:7-_¿Cómo_manejo_y_organizo_mis_archivos_y_carpetas?:Carpetas_y_directorios.-%5BGuadalinex-V6%5D)
-   * [Gestionar tus archivos y carpetas.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:7-_¿Cómo_manejo_y_organizo_mis_archivos_y_carpetas?:Gestionar_tus_archivos_y_carpetas.-%5BGuadalinex-V6%5D)
-   * [Comprimir y descomprimir archivos.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:7-_¿Cómo_manejo_y_organizo_mis_archivos_y_carpetas?:Comprimir_y_descomprimir_archivos.-%5BGuadalinex-V6%5D)
+   * [Personaliza tu administrador de archivos Nautilus](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/7-_¿Cómo_manejo_y_organizo_mis_archivos_y_carpetas?:Personaliza_tu_administrador_de_archivos_Nautilus-%5BGuadalinex-V6%5D).
+   * [Entorno de tu administrador de archivos Nautilus.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/7-_¿Cómo_manejo_y_organizo_mis_archivos_y_carpetas?:Entorno_de_tu_administrador_de_archivos_Nautilus.-%5BGuadalinex-V6%5D).
+   * [Archivos o ficheros.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/7-_¿Cómo_manejo_y_organizo_mis_archivos_y_carpetas?:Archivos_o_ficheros.-%5BGuadalinex-V6%5D).
+   * [Carpetas y directorios.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/7-_¿Cómo_manejo_y_organizo_mis_archivos_y_carpetas?:Carpetas_y_directorios.-%5BGuadalinex-V6%5D)
+   * [Gestionar tus archivos y carpetas.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/7-_¿Cómo_manejo_y_organizo_mis_archivos_y_carpetas?:Gestionar_tus_archivos_y_carpetas.-%5BGuadalinex-V6%5D)
+   * [Comprimir y descomprimir archivos.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/7-_¿Cómo_manejo_y_organizo_mis_archivos_y_carpetas?:Comprimir_y_descomprimir_archivos.-%5BGuadalinex-V6%5D)
 
 
 
@@ -150,9 +150,9 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  8- ¿Cómo sé quién es el administrador del sistema y quiénes son los usuarios?. 
 ==
-   * [Usuarios.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:8-_¿Cómo_sé_quién_es_el_administrador_del_sistema_y_quiénes_son_los_usuarios?:Usuarios.-%5BGuadalinex-V6%5D)
-   * [Grupos de Usuarios.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:8-_¿Cómo_sé_quién_es_el_administrador_del_sistema_y_quiénes_son_los_usuarios?:Grupos_de_Usuarios.-%5BGuadalinex-V6%5D)
-   * [Permisos.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:8-_¿Cómo_sé_quién_es_el_administrador_del_sistema_y_quiénes_son_los_usuarios?:Permisos.-%5BGuadalinex-V6%5D)
+   * [Usuarios.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/8-_¿Cómo_sé_quién_es_el_administrador_del_sistema_y_quiénes_son_los_usuarios?:Usuarios.-%5BGuadalinex-V6%5D)
+   * [Grupos de Usuarios.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/8-_¿Cómo_sé_quién_es_el_administrador_del_sistema_y_quiénes_son_los_usuarios?:Grupos_de_Usuarios.-%5BGuadalinex-V6%5D)
+   * [Permisos.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/8-_¿Cómo_sé_quién_es_el_administrador_del_sistema_y_quiénes_son_los_usuarios?:Permisos.-%5BGuadalinex-V6%5D)
  
 
 
@@ -167,26 +167,26 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
  9- Qué de cosas puedo hacer!!!!!. 
 ==
  * Oficina
-   * [¿Cómo creo un documento de texto?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:9-_Qué_de_cosas_puedo_hacer:Oficina:¿Cómo_creo_un_documento_de_texto?.-%5BGuadalinex-V6%5D)
-   * [¿Cómo hago hojas de cálculo y estadísticas?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:9-_Qué_de_cosas_puedo_hacer:Oficina:¿Cómo_hago_hojas_de_cálculo_y_estadísticas?.-%5BGuadalinex-V6%5D)
-   * [¿Cómo hago presentaciones en diapositivas?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:9-_Qué_de_cosas_puedo_hacer:Oficina:¿Cómo_hago_presentaciones_en_diapositivas?.-%5BGuadalinex-V6%5D)
-   * [¿Cómo creo mi propia base de datos?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:9-_Qué_de_cosas_puedo_hacer:Oficina:¿Cómo_creo_mi_propia_base_de_datos?.-%5BGuadalinex-V6%5D)
+   * [¿Cómo creo un documento de texto?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Oficina:¿Cómo_creo_un_documento_de_texto?.-%5BGuadalinex-V6%5D)
+   * [¿Cómo hago hojas de cálculo y estadísticas?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Oficina:¿Cómo_hago_hojas_de_cálculo_y_estadísticas?.-%5BGuadalinex-V6%5D)
+   * [¿Cómo hago presentaciones en diapositivas?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Oficina:¿Cómo_hago_presentaciones_en_diapositivas?.-%5BGuadalinex-V6%5D)
+   * [¿Cómo creo mi propia base de datos?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Oficina:¿Cómo_creo_mi_propia_base_de_datos?.-%5BGuadalinex-V6%5D)
  * Internet
-   * [¿Cómo me conecto a Internet?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:9-_Qué_de_cosas_puedo_hacer:Internet:¿Cómo_me_conecto_a_Internet?.-%5BGuadalinex-V6%5D)
-   * [¿Cómo navego por Internet?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:9-_Qué_de_cosas_puedo_hacer:Internet:¿Cómo_navego_por_Internet?.-%5BGuadalinex-V6%5D)
-   * [¿Cómo organizo mi correo electrónico?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:9-_Qué_de_cosas_puedo_hacer:Internet:¿Cómo_organizo_mi_correo_electrónico?.-%5BGuadalinex-V6%5D)
-   * [¿Cómo puedo hablar con los míos?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:9-_Qué_de_cosas_puedo_hacer:Internet:¿Cómo_puedo_hablar_con_los_míos?.-%5BGuadalinex-V6%5D)
+   * [¿Cómo me conecto a Internet?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Internet:¿Cómo_me_conecto_a_Internet?.-%5BGuadalinex-V6%5D)
+   * [¿Cómo navego por Internet?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Internet:¿Cómo_navego_por_Internet?.-%5BGuadalinex-V6%5D)
+   * [¿Cómo organizo mi correo electrónico?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Internet:¿Cómo_organizo_mi_correo_electrónico?.-%5BGuadalinex-V6%5D)
+   * [¿Cómo puedo hablar con los míos?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Internet:¿Cómo_puedo_hablar_con_los_míos?.-%5BGuadalinex-V6%5D)
  * Gráficos
-   * [Gráficos:¿Cómo veo mis fotos en el ordenador?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:9-_Qué_de_cosas_puedo_hacer:Gráficos:¿Cómo_veo_mis_fotos_en_el_ordenador?.-%5BGuadalinex-V6%5D)
-   * [Gráficos:¿Cómo retoco mis fotos?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:9-_Qué_de_cosas_puedo_hacer:Gráficos:¿Cómo_retoco_mis_fotos?.-%5BGuadalinex-V6%5D)
-   * [Gráficos:¿Cómo hago una captura?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:9-_Qué_de_cosas_puedo_hacer:Gráficos:¿Cómo_hago_una_captura?.-%5BGuadalinex-V6%5D)
+   * [Gráficos:¿Cómo veo mis fotos en el ordenador?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Gráficos:¿Cómo_veo_mis_fotos_en_el_ordenador?.-%5BGuadalinex-V6%5D)
+   * [Gráficos:¿Cómo retoco mis fotos?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Gráficos:¿Cómo_retoco_mis_fotos?.-%5BGuadalinex-V6%5D)
+   * [Gráficos:¿Cómo hago una captura?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Gráficos:¿Cómo_hago_una_captura?.-%5BGuadalinex-V6%5D)
  *  Multimedia 
-   *  [Multimedia:¿Cómo escucho mi música?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:9-_Qué_de_cosas_puedo_hacer:Multimedia:¿Cómo_escucho_mi_música?.-%5BGuadalinex-V6%5D)
-   *  [Multimedia:¿Cómo veo mis películas?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:9-_Qué_de_cosas_puedo_hacer:Multimedia:¿Cómo_veo_mis_películas?.-%5BGuadalinex-V6%5D)
+   *  [Multimedia:¿Cómo escucho mi música?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Multimedia:¿Cómo_escucho_mi_música?.-%5BGuadalinex-V6%5D)
+   *  [Multimedia:¿Cómo veo mis películas?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Multimedia:¿Cómo_veo_mis_películas?.-%5BGuadalinex-V6%5D)
  * Y más cosas...
-   * [Y más cosas:¿Cómo grabo mis archivos en un CD?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:9-_Qué_de_cosas_puedo_hacer:Y_más_cosas:¿Cómo_grabo_mis_archivos_en_un_CD?.-%5BGuadalinex-V6%5D)
-   * [Y más cosas:¿Cómo veo el contenido de la memoria USB?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:9-_Qué_de_cosas_puedo_hacer:Y_más_cosas:¿Cómo_veo_el_contenido_de_la_memoria_USB?.-%5BGuadalinex-V6%5D)
-   * [Y más cosas:¿Cómo hago una copia de seguridad?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:9-_Qué_de_cosas_puedo_hacer:Y_más_cosas:¿Cómo_hago_una_copia_de_seguridad?.-%5BGuadalinex-V6%5D)
+   * [Y más cosas:¿Cómo grabo mis archivos en un CD?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Y_más_cosas:¿Cómo_grabo_mis_archivos_en_un_CD?.-%5BGuadalinex-V6%5D)
+   * [Y más cosas:¿Cómo veo el contenido de la memoria USB?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Y_más_cosas:¿Cómo_veo_el_contenido_de_la_memoria_USB?.-%5BGuadalinex-V6%5D)
+   * [Y más cosas:¿Cómo hago una copia de seguridad?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Y_más_cosas:¿Cómo_hago_una_copia_de_seguridad?.-%5BGuadalinex-V6%5D)
 
  10- ¿Cómo añado y quito programas?. 
 ==
