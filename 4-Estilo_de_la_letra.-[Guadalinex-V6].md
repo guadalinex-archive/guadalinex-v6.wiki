@@ -1,0 +1,24 @@
+ 4-Estilo de la letra 
+=
+
+Todas las herramientas disponibles a tu alcance para darle al texto un formato determinado se encuentran en el menú *Formato* de la barra de menús, pero si quieres hacerlo más fácil, utiliza los botones de la barra de formato que incluyen las funciones que se utilizan con más frecuencia. Tanto en el menú *Formato* como en la barra de formato encontrarás todas las opciones disponibles para cambiar la letra del texto, los párrafos, el formato de página, los márgenes, el color, etc...
+
+   * Tipo de letra: para cambiar el tipo de letra debes acceder a la barra de menús **Formato→Carácter→Fuente→Fuente**. También podemos modificar el tipo de letra desde el menú desplegable de la barra de formato.
+
+{manual:tipo_letra1.jpg|Tipo de letra}}
+
+   * Estilo: para cambiar el estilo de letra debes acceder a la barra de menús **Formato→Carácter→Fuente→Estilo**. También se puede modificar en la barra de formato. El estilo hace referencia a tres tipos de formato de letra:
+
+                  *  negrita : letra con borde más grueso y de un color más intenso.
+                  *  cursiva: letra inclinada hacia la derecha.
+                  *  subrayado: letra subrayada.
+
+{manual:estilo_letra1.jpg|Estilo de letra}}
+
+   * Tamaño: puedes modificar el tamaño de la letra disminuyéndolo o aumentándolo a través del menú **Formato→Carácter→Fuente→Tamaño**, o también por la barra de formato.
+
+{manual:tamano_letra.jpg|Tamaño de letra}}
+
+
+ Si lees en algún otro sitio las palabras “fuente”, “tipografía”, “carácter”, referidas al entorno del procesador de textos, no te asustes, en realidad, dichos términos se refieren a las letras del texto que estás escribiendo.
+
