@@ -34,7 +34,7 @@ Para descargar esta versión, dirígete a la [página principal de Guadalinex] (
    * Definición del [Test de calidad](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Test_de_calidad-%5BGuadalinex-V6%5D)
    * Resultado de las [Pruebas de calidad](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Pruebas_de_calidad-%5BGuadalinex-V6%5D)
    * [Revisiones del manual](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Revisiones_del_manual-%5BGuadalinex-V6%5D)
-   * Pruebas de las [sincronizacion_ubuntu|sincronizaciones con Ubuntu](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/sincronizacion_ubuntu|sincronizaciones_con_Ubuntu-%5BGuadalinex-V6%5D)
+   * Pruebas de las [sincronizaciones con Ubuntu](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/sincronizacion_ubuntu|sincronizaciones_con_Ubuntu-%5BGuadalinex-V6%5D)
    * [Pruebas de paquetes ]
    * [Pruebas con certificado digital y DNIe ]]
  * Redacción del [Manual de Guadalinex V6](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Manual:Indice|Manual_de_Guadalinex_V6-%5BGuadalinex-V6%5D)
