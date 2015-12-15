@@ -689,9 +689,3 @@ Véase también MP3.
  * **XML**: véase Extensible Markup Language.
 
 
-
-
-
----
-
-*Anterior**: [..:13-_faqs_con_supuestos_practicos:no_te_lo_puedes_perder|No te lo puedes perder!!!!](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/..:13-_faqs_con_supuestos_practicos:no_te_lo_puedes_perder|No_te_lo_puedes_perder!!!!-%5BGuadalinex-V6%5D)
