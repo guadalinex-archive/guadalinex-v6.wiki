@@ -35,8 +35,8 @@ Para descargar esta versión, dirígete a la [página principal de Guadalinex] (
    * Resultado de las [Pruebas de calidad](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Pruebas_de_calidad-%5BGuadalinex-V6%5D)
    * [Revisiones del manual](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Revisiones_del_manual-%5BGuadalinex-V6%5D)
    * Pruebas de las [sincronizaciones con Ubuntu](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/sincronizacion_ubuntu|sincronizaciones_con_Ubuntu-%5BGuadalinex-V6%5D)
-   * [Pruebas de paquetes ]
-   * [Pruebas con certificado digital y DNIe ]]
+   * [Pruebas de paquetes](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/pruebas_de_paquetes-%5BGuadalinex-V6%5D)
+   * [Pruebas con certificado digital y DNIe ](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/pruebas_con_certificado_digital-%5BGuadalinex-V6%5D)
  * Redacción del [Manual de Guadalinex V6](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Manual:Indice|Manual_de_Guadalinex_V6-%5BGuadalinex-V6%5D)
 
  * [Versión Alfa] (http:www.guadalinex.org/descargador/index.php?nombre=guadalinex-v6-desktop-alpha1.iso)
