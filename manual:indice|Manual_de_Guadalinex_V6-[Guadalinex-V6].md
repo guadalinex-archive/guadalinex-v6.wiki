@@ -132,12 +132,12 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
  7- ¿Cómo manejo y organizo mis archivos y carpetas?. 
 ==
 
-   * [Personaliza tu administrador de archivos Nautilus](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/7-_¿Cómo_manejo_y_organizo_mis_archivos_y_carpetas?:Personaliza_tu_administrador_de_archivos_Nautilus-%5BGuadalinex-V6%5D).
-   * [Entorno de tu administrador de archivos Nautilus.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/7-_¿Cómo_manejo_y_organizo_mis_archivos_y_carpetas?:Entorno_de_tu_administrador_de_archivos_Nautilus.-%5BGuadalinex-V6%5D).
-   * [Archivos o ficheros.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/7-_¿Cómo_manejo_y_organizo_mis_archivos_y_carpetas?:Archivos_o_ficheros.-%5BGuadalinex-V6%5D).
-   * [Carpetas y directorios.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/7-_¿Cómo_manejo_y_organizo_mis_archivos_y_carpetas?:Carpetas_y_directorios.-%5BGuadalinex-V6%5D)
-   * [Gestionar tus archivos y carpetas.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/7-_¿Cómo_manejo_y_organizo_mis_archivos_y_carpetas?:Gestionar_tus_archivos_y_carpetas.-%5BGuadalinex-V6%5D)
-   * [Comprimir y descomprimir archivos.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/7-_¿Cómo_manejo_y_organizo_mis_archivos_y_carpetas?:Comprimir_y_descomprimir_archivos.-%5BGuadalinex-V6%5D)
+   * [Personaliza tu administrador de archivos Nautilus](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Personaliza_tu_administrador_de_archivos_Nautilus-%5BGuadalinex-V6%5D).
+   * [Entorno de tu administrador de archivos Nautilus.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Entorno_de_tu_administrador_de_archivos_Nautilus.-%5BGuadalinex-V6%5D).
+   * [Archivos o ficheros.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Archivos_o_ficheros.-%5BGuadalinex-V6%5D).
+   * [Carpetas y directorios.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Carpetas_y_directorios.-%5BGuadalinex-V6%5D)
+   * [Gestionar tus archivos y carpetas.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Gestionar_tus_archivos_y_carpetas.-%5BGuadalinex-V6%5D)
+   * [Comprimir y descomprimir archivos.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Comprimir_y_descomprimir_archivos.-%5BGuadalinex-V6%5D)
 
 
 
@@ -150,9 +150,9 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  8- ¿Cómo sé quién es el administrador del sistema y quiénes son los usuarios?. 
 ==
-   * [Usuarios.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/8-_¿Cómo_sé_quién_es_el_administrador_del_sistema_y_quiénes_son_los_usuarios?:Usuarios.-%5BGuadalinex-V6%5D)
-   * [Grupos de Usuarios.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/8-_¿Cómo_sé_quién_es_el_administrador_del_sistema_y_quiénes_son_los_usuarios?:Grupos_de_Usuarios.-%5BGuadalinex-V6%5D)
-   * [Permisos.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/8-_¿Cómo_sé_quién_es_el_administrador_del_sistema_y_quiénes_son_los_usuarios?:Permisos.-%5BGuadalinex-V6%5D)
+   * [Usuarios.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Usuarios.-%5BGuadalinex-V6%5D)
+   * [Grupos de Usuarios.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Grupos_de_Usuarios.-%5BGuadalinex-V6%5D)
+   * [Permisos.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Permisos.-%5BGuadalinex-V6%5D)
  
 
 
@@ -167,10 +167,10 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
  9- Qué de cosas puedo hacer!!!!!. 
 ==
  * Oficina
-   * [¿Cómo creo un documento de texto?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Oficina:¿Cómo_creo_un_documento_de_texto?.-%5BGuadalinex-V6%5D)
-   * [¿Cómo hago hojas de cálculo y estadísticas?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Oficina:¿Cómo_hago_hojas_de_cálculo_y_estadísticas?.-%5BGuadalinex-V6%5D)
-   * [¿Cómo hago presentaciones en diapositivas?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Oficina:¿Cómo_hago_presentaciones_en_diapositivas?.-%5BGuadalinex-V6%5D)
-   * [¿Cómo creo mi propia base de datos?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Oficina:¿Cómo_creo_mi_propia_base_de_datos?.-%5BGuadalinex-V6%5D)
+   * [¿Cómo creo un documento de texto?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/¿Cómo_creo_un_documento_de_texto?.-%5BGuadalinex-V6%5D)
+   * [¿Cómo hago hojas de cálculo y estadísticas?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/¿Cómo_hago_hojas_de_cálculo_y_estadísticas?.-%5BGuadalinex-V6%5D)
+   * [¿Cómo hago presentaciones en diapositivas?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/¿Cómo_hago_presentaciones_en_diapositivas?.-%5BGuadalinex-V6%5D)
+   * [¿Cómo creo mi propia base de datos?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/¿Cómo_creo_mi_propia_base_de_datos?.-%5BGuadalinex-V6%5D)
  * Internet
    * [¿Cómo me conecto a Internet?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Internet:¿Cómo_me_conecto_a_Internet?.-%5BGuadalinex-V6%5D)
    * [¿Cómo navego por Internet?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Internet:¿Cómo_navego_por_Internet?.-%5BGuadalinex-V6%5D)
@@ -211,12 +211,12 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  12- Para los que quieran más. 
 ==
- * [Colaborar con Guadalinex](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/manual:12-_para_los_que_quieran_mas:Colaborar_con_Guadalinex-%5BGuadalinex-V6%5D) 
+ * [Colaborar con Guadalinex](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Colaborar_con_Guadalinex-%5BGuadalinex-V6%5D) 
   
 
  13- FAQs con supuestos prácticos. 
 ==
-   * [No te lo puedes perder!!!!.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/manual:13-_faqs_con_supuestos_practicos:No_te_lo_puedes_perder!!!!.-%5BGuadalinex-V6%5D)
+   * [No te lo puedes perder!!!!.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/No_te_lo_puedes_perder!!!!.-%5BGuadalinex-V6%5D)
 
 
 
@@ -226,7 +226,7 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
  14- Glosario de términos. 
 ==
 
- * [De la A a la Z.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/manual:14-_glosario_de_terminos:De_la_A_a_la_Z.-%5BGuadalinex-V6%5D)
+ * [De la A a la Z.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/De_la_A_a_la_Z.-%5BGuadalinex-V6%5D)
 
 
 
