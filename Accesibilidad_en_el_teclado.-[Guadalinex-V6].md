@@ -1,0 +1,26 @@
+ Accesibilidad en el teclado 
+=
+La accesibilidad en el teclado está pensada para ofrecer ayuda a todas aquellas personas que tienen dificultades físicas motoras para escribir y manejar un teclado.
+
+Para configurar la accesibilidad en el teclado, tienes que hacer clic en el panel superior del escritorio en el menú **Sistema→Preferencias→Teclado→Accesibilidad.**
+
+{manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad:accesibilidad_teclado_2.jpg|Accesibilidad teclado}}
+
+Permite seleccionar funcionalidades como:
+
+   * Teclas persistentes: esta característica te permite, en una combinación de teclas, pulsar esas teclas en una secuencia, es decir, una detrás de otra, en lugar de simultáneamente. Se utiliza para usuarios incapaces de pulsar dos o más teclas simultáneamente.
+
+Para activar la característica de teclas persistentes desde el teclado, pulsa la tecla Mayús cinco veces. Se te abrirá una ventana para que confirmes que quieres activar las teclas persistentes.
+
+El atajo de teclado Mayús automáticamente selecciona todas las opciones de las teclas persistentes. 
+
+Para desactivar las teclas persistentes debes pulsar de nuevo cinco veces seguidas la tecla Mayús. Confirma en la ventana que te aparece que quieres desactivarlas.
+
+{manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad:desactivar_teclas_persistentes.jpg|Desactivar teclas persistentes}}
+
+
+   * Teclas lentas: para que tu teclado sólo acepte las teclas pulsadas durante cierto tiempo. El *Retardo*  controla la duración para la que debes pulsar y mantener una tecla antes de que el sistema la acepte. Este aspecto de la característica beneficia a los usuarios que frecuentemente  presionan teclas que no tratan de pulsar.
+
+   * Rechazo de teclas: se usa para ignorar repeticiones de pulsaciones de teclas realizadas de forma rápida. Se utiliza para usuarios con deficiencias motoras que presionan la misma tecla varias veces cuando sólo trataban de hacerlo una vez.
+
+Puedes marcar la casilla de verificación de la opción *Ignorar pulsaciones duplicadas rápidas* para especificar la duración de tiempo,después de la primera pulsación de tecla, que va a tardar el sistema en ignorar todas las posteriores pulsaciones repetidas de la misma tecla.
