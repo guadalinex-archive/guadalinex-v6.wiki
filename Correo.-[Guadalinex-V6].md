@@ -1,7 +1,7 @@
  Correo 
 =
 
-*-Enviar un mensaje**.
+**-Enviar un mensaje**.
 En el apartado anterior te hemos explicado las tareas que puedes realizar en este apartado del correo desde la barra de iconos. Pero todavía no te hemos explicado el proceso para enviar y recibir correos electrónicos desde Evolution.
 
 Para ello, debes estar dentro de la sección *Correo* y hacer clic en la barra de iconos en el menú **Nuevo→Mensaje de correo.**
@@ -32,7 +32,7 @@ Haciendo clic con el botón derecho del ratón encima del mensaje concreto con e
 
 
 
-*-Personalizar los mensajes.**
+**-Personalizar los mensajes.**
 Para que puedas gestionar y cambiar todos los aspectos que tienen que ver con la apariencia de tus mensajes y contactos, Evolution presenta dos amplios apartados que te resumimos a continuación:
 
 Opciones de correo: para entrar en esta sección debes hacer clic en la barra de menús en **Editar→Preferencias**, y seleccionar las *Opciones de correo*. Como puedes observar en la ventana que se te abre hay varias pestañas referidas a : aspectos generales, correos HTML, etiquetas, cabeceras, SPAM, contactos automáticos, calendario y tareas. Para que te hagas una idea, desde aquí podrás gestionar y modificar el tipo de letra que usas en tus mensajes, la presentación de dichos mensajes, la carga de imágenes y animaciones, clasificar tus correos por etiquetas y colores, añadir o quitar las cabeceras de los correos, librarte de los SPAM, sincronizar la información de tu lista de contactos con el programa de mensajería instantánea Pidgin, etc...
