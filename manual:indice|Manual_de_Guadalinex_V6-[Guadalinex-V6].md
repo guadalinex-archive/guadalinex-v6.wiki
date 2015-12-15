@@ -39,8 +39,8 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  2- ¿Cómo surgió Guadalinex?. 
 ==
-   * [Orígenes.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:2-_¿Cómo_surgió_Guadalinex?.:Orígenes.-%5BGuadalinex-V6%5D)
-   * [¿Quién usa Guadalinex?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/.:2-_¿Cómo_surgió_Guadalinex?.:¿Quién_usa_Guadalinex?.-%5BGuadalinex-V6%5D)
+   * [Orígenes.](https://github.com/junta-de-andalucia/guadalinex-v6/wiki/origenes-%5BGuadalinex-V6%5D)
+   * [¿Quién usa Guadalinex?.](https://github.com/junta-de-andalucia/guadalinex-v6/wiki/quien_usa_guadalinex-%5BGuadalinex-V6%5D)
 
 
 
