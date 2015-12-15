@@ -166,24 +166,25 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  9- Qué de cosas puedo hacer!!!!!. 
 ==
- * Oficina
+
+* Oficina
    * [¿Cómo creo un documento de texto?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/¿Cómo_creo_un_documento_de_texto?.-%5BGuadalinex-V6%5D)
    * [¿Cómo hago hojas de cálculo y estadísticas?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/¿Cómo_hago_hojas_de_cálculo_y_estadísticas?.-%5BGuadalinex-V6%5D)
    * [¿Cómo hago presentaciones en diapositivas?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/¿Cómo_hago_presentaciones_en_diapositivas?.-%5BGuadalinex-V6%5D)
    * [¿Cómo creo mi propia base de datos?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/¿Cómo_creo_mi_propia_base_de_datos?.-%5BGuadalinex-V6%5D)
- * Internet
+* Internet
    * [¿Cómo me conecto a Internet?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Internet:¿Cómo_me_conecto_a_Internet?.-%5BGuadalinex-V6%5D)
    * [¿Cómo navego por Internet?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Internet:¿Cómo_navego_por_Internet?.-%5BGuadalinex-V6%5D)
    * [¿Cómo organizo mi correo electrónico?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Internet:¿Cómo_organizo_mi_correo_electrónico?.-%5BGuadalinex-V6%5D)
    * [¿Cómo puedo hablar con los míos?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Internet:¿Cómo_puedo_hablar_con_los_míos?.-%5BGuadalinex-V6%5D)
- * Gráficos
+* Gráficos
    * [Gráficos:¿Cómo veo mis fotos en el ordenador?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Gráficos:¿Cómo_veo_mis_fotos_en_el_ordenador?.-%5BGuadalinex-V6%5D)
    * [Gráficos:¿Cómo retoco mis fotos?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Gráficos:¿Cómo_retoco_mis_fotos?.-%5BGuadalinex-V6%5D)
    * [Gráficos:¿Cómo hago una captura?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Gráficos:¿Cómo_hago_una_captura?.-%5BGuadalinex-V6%5D)
- *  Multimedia 
+*  Multimedia 
    *  [Multimedia:¿Cómo escucho mi música?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Multimedia:¿Cómo_escucho_mi_música?.-%5BGuadalinex-V6%5D)
    *  [Multimedia:¿Cómo veo mis películas?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Multimedia:¿Cómo_veo_mis_películas?.-%5BGuadalinex-V6%5D)
- * Y más cosas...
+* Y más cosas...
    * [Y más cosas:¿Cómo grabo mis archivos en un CD?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Y_más_cosas:¿Cómo_grabo_mis_archivos_en_un_CD?.-%5BGuadalinex-V6%5D)
    * [Y más cosas:¿Cómo veo el contenido de la memoria USB?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Y_más_cosas:¿Cómo_veo_el_contenido_de_la_memoria_USB?.-%5BGuadalinex-V6%5D)
    * [Y más cosas:¿Cómo hago una copia de seguridad?.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/9-_Qué_de_cosas_puedo_hacer:Y_más_cosas:¿Cómo_hago_una_copia_de_seguridad?.-%5BGuadalinex-V6%5D)
