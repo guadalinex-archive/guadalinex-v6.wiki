@@ -21,9 +21,9 @@ Standards-Version: 3.8.0
 Homepage: http:launchpad.net/gru
 Vcs-Browser: http:bazaar.launchpad.net/~guadalinex-members/gru/trunk/changes
 Vcs-Bzr: http:bazaar.launchpad.net/~guadalinex-members/gru/trunk
+</code>
 
-
-
+<code>
 Package: gru
 Architecture: all
 Depends: ${python:Depends}, zenity, python, grub, gksu
