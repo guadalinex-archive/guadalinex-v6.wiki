@@ -6,9 +6,9 @@ Guadalinex, al igual que el resto de distribuciones basadas en [GNU/Linux](https
 Así que, ahora que sabes lo importante que es que tengas conexión a Internet en tu equipo para el correcto funcionamiento del mismo, vamos a explicarte como debes hacer tu conexión a la red.
 
 
-[Preparándome para la conexión.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Preparándome_para_la_conexión.-%5BGuadalinex-V7%5D)
+[Preparándome para la conexión.](https://github.com/junta-de-andalucia/guadalinex-V6/wiki/Preparándome_para_la_conexión.-%5BGuadalinex-V6%5D)
 
-[Tipos de redes.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Tipos_de_redes.-%5BGuadalinex-V7%5D)
+[Tipos de redes.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Tipos_de_redes.-%5BGuadalinex-V6%5D)
 
-[Comparto mis archivos con los míos.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Comparto_mis_archivos_con_los_míos.-%5BGuadalinex-V7%5D)
+[Comparto mis archivos con los míos.](https://github.com/junta-de-andalucia/guadalinex-V6/wiki/Comparto_mis_archivos_con_los_míos.-%5BGuadalinex-V6%5D)
 
