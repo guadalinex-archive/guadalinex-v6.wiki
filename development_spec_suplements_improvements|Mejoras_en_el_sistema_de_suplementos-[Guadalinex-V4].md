@@ -74,7 +74,7 @@ Para disponer de un mecanismo de ejecución de tareas previas a la instalación 
 
  Relación con el entorno 
 ===
-El proceso de instalación de un suplemento hace uso de Hermes para detectar el CD/DVD en el que se encuentra el suplemento en sí. Más concretamente, crea un nuevo actor para Hermes que se encarga de la tarea de instalación. Es por ello que hay que tener en cuenta los cambios que se realizarán en éste, en especial [Internacionalización](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Internacionalización-%5BGuadalinex-V6%5D) y [Mejora selección de actores.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/development_spec_actor_select-%5BGuadalinex-V6%5D)
+El proceso de instalación de un suplemento hace uso de Hermes para detectar el CD/DVD en el que se encuentra el suplemento en sí. Más concretamente, crea un nuevo actor para Hermes que se encarga de la tarea de instalación. Es por ello que hay que tener en cuenta los cambios que se realizarán en éste, en especial [Internacionalización](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/Internacionalización-%5BGuadalinex-V6%5D) y [Mejora selección de actores.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/development_spec_actor_select-%5BGuadalinex-V4%5D)
 
 --- 
 
