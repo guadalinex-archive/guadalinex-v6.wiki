@@ -2,4 +2,4 @@
 
 | Fecha | Página | Comentario |
 |-------|--------|------------|
-| dd/mm/aaaa | [Conoce el Software Libre:¿Inconvenientes?](./1-_Conoce_el_Software_Libre:¿Inconvenientes.md) | No se entiende tal cosa |
+| dd/mm/aaaa | [Conoce el Software Libre:¿Inconvenientes?](./1-_Conoce_el_Software_Libre:¿Inconvenientes) | No se entiende tal cosa |

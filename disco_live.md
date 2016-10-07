@@ -24,6 +24,6 @@ Debes insertar el CD en el lector y apagar tu ordenador. Luego vuelve a encender
 
 -------------------------------------------------------
 
-**Anterior**: [¿Cómo conseguirlo?](./como_conseguirlo.md)
+**Anterior**: [¿Cómo conseguirlo?](./como_conseguirlo)
 
-**Siguiente**: [¿Qué es la BIOS?. ¿Cómo acceder?](./que_es_la_bios_como_acceder.md)
+**Siguiente**: [¿Qué es la BIOS?. ¿Cómo acceder?](./que_es_la_bios_como_acceder)

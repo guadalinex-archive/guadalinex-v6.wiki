@@ -47,6 +47,6 @@ De forma automática te aparecerá la primera ventana del asistente que te guiar
 
 --------------------------------------------------------
 
-**Anterior**: [Instalación en un equipo con más de un sistema operativo](./instalacion_en_un_equipo_con_mas_de_un_sistema_operativo-[Guadalinex-V6].md)
+**Anterior**: [Instalación en un equipo con más de un sistema operativo](./instalacion_en_un_equipo_con_mas_de_un_sistema_operativo-[Guadalinex-V6])
 
-**Siguiente**: [Un paseo por el escritorio](./4-_¿Cómo_doy_un_paseo_por_el_escritorio.md)
+**Siguiente**: [Un paseo por el escritorio](./4-_¿Cómo_doy_un_paseo_por_el_escritorio)

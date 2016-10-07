@@ -1,7 +1,7 @@
 # Cómo subir paquetes al PPA de Guadalinex
 
 Para subir un paquete al [PPA de Guadalinex](http:*launchpad.net/~guadalinex-members/+archive/ppa) son necesarias varias cosas:
-* [Tener una cuenta en launchpad](./procedimientos_ppa.md)
+* [Tener una cuenta en launchpad](./procedimientos_ppa)
 * Formar parte del grupo [Guadalinex Mantainers](http:*launchpad.net/~guadalinex-members)
 * [Tener una clave GPG](http:*www.guiasinformaticas.es/crear-una-llave-gpg)
 * Tener añadida nuestra clave GPG a nuestra cuenta de Launchpad

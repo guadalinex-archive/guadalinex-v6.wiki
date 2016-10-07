@@ -18,6 +18,6 @@ Cuando termine el proceso de carga te aparecerá el escritorio de la V.6 con un 
 
 -----------------------------------------------
 
-**Anterior:**  [¿Qué es la BIOS?, ¿Cómo acceder?](./que_es_la_bios_como_acceder.md)
+**Anterior:**  [¿Qué es la BIOS?, ¿Cómo acceder?](./que_es_la_bios_como_acceder)
 
-**Siguiente:** [Instalación en un equipo que no tiene ningún sistema operativo](./instalacion_en_un_equipo_que_no_tiene_ningun_sistema_operativo-[Guadalinex-V6].md)
+**Siguiente:** [Instalación en un equipo que no tiene ningún sistema operativo](./instalacion_en_un_equipo_que_no_tiene_ningun_sistema_operativo-[Guadalinex-V6])

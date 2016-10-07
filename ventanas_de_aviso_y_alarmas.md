@@ -17,6 +17,6 @@ En el caso de las alarmas o avisos sonoros, para eliminarlos en el caso concreto
 
 ----
 
-**Anterior**: [Ventanas de conversación](./Ventanas_de_conversación.-[Guadalinex-V6].md)
+**Anterior**: [Ventanas de conversación](./Ventanas_de_conversación.-[Guadalinex-V6])
 
-**Siguiente**: [Pidgin](./Pidgin.-[Guadalinex-V6].md)
+**Siguiente**: [Pidgin](./Pidgin.-[Guadalinex-V6])

@@ -34,6 +34,6 @@ Todas estas herramientas se distribuyen en barras colocadas en la parte superior
 
 ----
 
-**Anterior**: [Abrir un documento nuevo o que ya existe](./2-Abrir_un_documento_nuevo_o_que_ya_existe.-[Guadalinex-V6].md)
+**Anterior**: [Abrir un documento nuevo o que ya existe](./2-Abrir_un_documento_nuevo_o_que_ya_existe.-[Guadalinex-V6])
 
-**Siguiente**: [Estilo de la letra](./4-Estilo_de_la_letra.-[Guadalinex-V6].md)
+**Siguiente**: [Estilo de la letra](./4-Estilo_de_la_letra.-[Guadalinex-V6])

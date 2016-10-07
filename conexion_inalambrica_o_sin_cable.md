@@ -34,6 +34,6 @@ Para conocer todos estos datos, lo más fácil es que te los proporcione el Serv
 
 ----
 
-**Anterior**: [Conexión cableada](./conexion_cableada.md)
+**Anterior**: [Conexión cableada](./conexion_cableada)
 
-**Siguiente**: [Conexión de banda ancha móvil](./conexion_de_banda_ancha_movil.md)
+**Siguiente**: [Conexión de banda ancha móvil](./conexion_de_banda_ancha_movil)

@@ -26,6 +26,6 @@ Así de rápido y fácil, ya deberías poder navegar por Internet.
 
 ----
 
-**Anterior**: [Conexión inalámbrica o sin cable](./conexion_inalambrica_o_sin_cable.md)
+**Anterior**: [Conexión inalámbrica o sin cable](./conexion_inalambrica_o_sin_cable)
 
-**Siguiente**: [Conexión VPN](./conexion_vpn.md)
+**Siguiente**: [Conexión VPN](./conexion_vpn)

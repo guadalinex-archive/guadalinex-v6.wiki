@@ -18,6 +18,6 @@ En esa ventana, marca la casilla de verificación *Conectar automáticamente*. S
 
 ----
 
-**Anterior**: [Conexión de banda ancha móvil](./conexion_de_banda_ancha_movil.md)
+**Anterior**: [Conexión de banda ancha móvil](./conexion_de_banda_ancha_movil)
 
-**Siguiente**: [Conexión DSL, punto a punto o por módem](./conexion_dsl_punto_a_punto_o_por_modem.md)
+**Siguiente**: [Conexión DSL, punto a punto o por módem](./conexion_dsl_punto_a_punto_o_por_modem)

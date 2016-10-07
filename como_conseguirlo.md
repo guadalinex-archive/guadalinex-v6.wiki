@@ -9,6 +9,6 @@ Te aconsejamos que visites nuestra web y te informes, de manera actualizada, có
 
 ---------------------------------------------------
 
-**Anterior**: [¿Quíen usa Guadalinex?](./quien_usa_guadalinex-[Guadalinex-V6].md)
+**Anterior**: [¿Quíen usa Guadalinex?](./quien_usa_guadalinex-[Guadalinex-V6])
 
-**Siguiente**: [Disco live](./disco_live.md)
+**Siguiente**: [Disco live](./disco_live)

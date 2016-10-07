@@ -16,7 +16,6 @@ En la ventana que te aparece, marcas la casilla de verificación *Conectar autom
 
 ----
 
-**Anterior**: [Conexión VPN](./conexion_vpn.md)
+**Anterior**: [Conexión VPN](./conexion_vpn)
 
-**Siguiente**: [Comparte tus archivos con los tuyos](./Comparto_mis_archivos_con_los_míos.-[Guadalinex-V6].md
-)
+**Siguiente**: [Comparte tus archivos con los tuyos](./Comparto_mis_archivos_con_los_míos.-[Guadalinex-V6])

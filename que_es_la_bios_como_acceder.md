@@ -14,6 +14,6 @@ No olvides guardar los cambios antes de salir de la BIOS.
 
 -----------------------------------------------------------
 
-**Anterior**: [Disco live](./disco_live.txt)
+**Anterior**: [Disco live](./disco_live)
 
-**Siguiente**: [Demostración de Guadalinex](././demostracion_de_guadalinex.md)
+**Siguiente**: [Demostración de Guadalinex](././demostracion_de_guadalinex)

@@ -22,6 +22,6 @@ Pero si después de todo no consigues que tu conexión por cable funcione, tendr
 
 ----
 
-**Anterior**: [Tipos de redes](./tipos_de_redes.md)
+**Anterior**: [Tipos de redes](./tipos_de_redes)
 
-**Siguiente**: [Conexión inalámbrica o sin cable](./conexion_inalambrica_o_sin_cable.txt)
+**Siguiente**: [Conexión inalámbrica o sin cable](./conexion_inalambrica_o_sin_cable)

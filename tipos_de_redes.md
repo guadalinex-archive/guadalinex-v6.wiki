@@ -14,14 +14,14 @@ Ese router, en la actualidad, te permite realizar una conexión con cable, y tam
 
 A continuación vamos a detallarte los tipos de conexiones que puedes establecer para conectarte a Internet.
 
-* [Conexión cableada.](./conexion_cableada.md)
-* [Conexión inalámbrica o sin cable.](./conexion_inalambrica_o_sin_cable.md)
-* [Conexión de banda ancha móvil.](./conexion_de_banda_ancha_movil.md)
-* [Conexión VPN.](./conexion_vpn.md)
-* [Conexión DSL, punto a punto o por módem.](./conexion_dsl_punto_a_punto_o_por_modem.md)
+* [Conexión cableada.](./conexion_cableada)
+* [Conexión inalámbrica o sin cable.](./conexion_inalambrica_o_sin_cable)
+* [Conexión de banda ancha móvil.](./conexion_de_banda_ancha_movil)
+* [Conexión VPN.](./conexion_vpn)
+* [Conexión DSL, punto a punto o por módem.](./conexion_dsl_punto_a_punto_o_por_modem)
 
 ----
 
-**Anterior**: [Preparándote para la conexión](./Preparándome_para_la_conexión.-[Guadalinex-V6].md)
+**Anterior**: [Preparándote para la conexión](./Preparándome_para_la_conexión.-[Guadalinex-V6])
 
-**Siguiente**: [Conexión cableada](./conexion_cableada.md)
+**Siguiente**: [Conexión cableada](./conexion_cableada)
