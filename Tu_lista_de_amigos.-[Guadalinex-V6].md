@@ -9,5 +9,5 @@ Y en la parte inferior se refleja tu estado y la foto de tu perfil que hayas añ
 
 Como puedes observar, ahora mismo tendría que aparecerte, en el cuadro blanco central, un mensaje de que tienes correos electrónicos nuevos sin leer. Si en ese momento quieres acceder a tu cuenta de correo para leerlos, haz clic encima del texto *Tiene cuatro nuevos correos*, y el programa te permite visualizar los cuatro correos añadiendo datos como, la cuenta a donde te han llegado esos correos, el remitente y el asunto. Puedes hacer clic en el botón *Abrir todos los mensajes*, o seleccionar en negro el correo concreto que quieres leer y hacer clic en el botón *Abrir correo*.
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:visualizar_correo.jpg|Visualizar tu correo}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/visualizar_correo.jpg" alt="Visualizar tu correo" title="Visualizar tu correo" />
 

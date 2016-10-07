@@ -34,11 +34,11 @@ El administrador como root es el único que puede crear nuevos usuarios o grupos
 
 
 **-Crear usuarios:** para crear un usuario nuevo en tu sistema debes hacer clic en el panel superior del escritorio en el menú **Sistema→Administración→Usuarios y Grupos.**
-{manual:8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios:entrar_usuarios.jpg|Crear usuarios}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios/entrar_usuarios.jpg" alt="Crear usuarios" title="Crear usuarios" />
 
 Lo primero que tienes que hacer en la ventana que te aparece es hacer clic en el botón *Desbloquear* situada en la parte inferior de la ventana, ya verás como te pide tu contraseña para convertirte en usuario root y poder crear usuarios.
 
-{manual:8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios:desbloquear.jpg|Desbloquear}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios/desbloquear.jpg" alt="Desbloquear" title="Desbloquear" />
 
 Una vez que has tecleado tu contraseña vuelves a la ventana de antes, *Ajustes de los usuarios*, aquí haces clic en el botón *Añadir usuarios*, y se abre otra ventana con las siguientes pestañas:
 
@@ -47,23 +47,23 @@ Configuración básica: datos sobre el nombre de usuario, su nombre real, y el t
 
 Puedes generar la contraseña del nuevo usuario de dos maneras: a mano, escribiendo la contraseña que tu elijas para el usuario; y de forma aleatoria, donde es el sistema el que te da una contraseña al azar para tu usuario. Te recomendamos que generes la contraseña a mano, siempre será más fácil de recordar que la que genere el sistema.
 
-{manual:8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios:cuenta.jpg|Cuenta del usuario}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios/cuenta.jpg" alt="Cuenta del usuario" title="Cuenta del usuario" />
 
   *  Contacto:  datos personales sobre el usuario del tipo número de teléfono.
 
-{manual:8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios:contacto_usuario.jpg|Datos de contacto}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios/contacto_usuario.jpg" alt="Datos de contacto" title="Datos de contacto" />
 
   *  Privilegios del usuario: esta pestaña te ofrece un listado de tareas administrativas para que tú elijas las que va a poder realizar ese usuario, es decir, los privilegios que le vas a conceder, sólo tienes que marcar la casilla de verificación para dar ese privilegio.
 
-{manual:8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios:privilegios_usuarios.jpg|Privilegios del usuario}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios/privilegios_usuarios.jpg" alt="Privilegios del usuario" title="Privilegios del usuario" />
 
   *  Avanzado: de este apartado lo que más te interesa a tener en cuenta es el  directorio personal de ese usuario y el grupo principal al que pertenece.
 
-{manual:8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios:avanzado_usuario.jpg|Avanzado}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios/avanzado_usuario.jpg" alt="Avanzado" title="Avanzado" />
 
 
 
 **-Modificar y borrar usuarios:** para modificar usuarios tienes que seleccionarlo en la lista de usuarios que aparece en la ventana, para a continuación hacer clic en el botón *Propiedades*, donde te aparecerá la misma ventana que al crearlo, con información sobre su cuenta, datos de contacto,privilegios y configuración avanzada.
 Y para borrar algún usuario tienes que seleccionarlo en el listado y después haces clic en el botón *Borrar* situado en la parte derecha de la ventana. El sistema además te pregunta si estás seguro de borrar la cuenta de ese usuario, para así evitar que se elimine algún usuario por error.
 
-{manual:8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios:modificar_usuarios.jpg|Modificar y borrar usuarios}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios/modificar_usuarios.jpg" alt="Modificar y borrar usuarios" title="Modificar y borrar usuarios" />

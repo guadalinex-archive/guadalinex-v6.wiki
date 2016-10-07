@@ -6,20 +6,20 @@ De izquierda a derecha en el polo norte nos encontramos con:
 * **1- Los menús.** 
 Puedes observar tres menús desplegables o contextuales, como prefieras llamarlos, que al hacer clic sobre ellos con el botón izquierdo del ratón, despliegan una serie de opciones a elegir. Estos menús son:
 
-{manual:4-_como_doy_un_paseo_por_el_escritorio:menus_escritorio.jpg|Menús del panel superior}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/4-_como_doy_un_paseo_por_el_escritorio/menus_escritorio.jpg" alt="Menús del panel superior" title="Menús del panel superior" />
 
    * Aplicaciones: este menú contiene todos los programas que tienes instalados en tu ordenador, y además están reunidos por áreas temáticas que hacen referencia a las tareas que se realizan más frecuentemente: Accesibilidad, Accesorios, Gráficos, Internet, Juegos, Oficina, Sonido y Vídeo.
 Seguro que en más de una ocasión vas a necesitar utilizar un programa que no está en este menú *Aplicaciones*, ya que en este menú solo se incluyen aquellos programas que más se utilizan. No te preocupes, para eso se incluye la opción *Añadir y Quitar*, para que accedas al listado general que incluye la totalidad de todos los programas y añadas aquellos que te interesan, o también puede desinstalar aquellos que ya no te hacen falta y que están ocupando espacio en el disco duro de tu ordenador innecesariamente.
 
-{manual:4-_como_doy_un_paseo_por_el_escritorio:menu_aplicaciones.jpg|Menú aplicaciones}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/4-_como_doy_un_paseo_por_el_escritorio/menu_aplicaciones.jpg" alt="Menú aplicaciones" title="Menú aplicaciones" />
 
    * Lugares: menú que se utiliza como atajo a los lugares de almacenamiento de tu disco duro donde guardas tus archivos y carpetas. También te permite acceder a opciones relacionadas con la red y búsqueda de archivos.
 
-{manual:4-_como_doy_un_paseo_por_el_escritorio:menu_lugares.jpg|Menú lugares}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/4-_como_doy_un_paseo_por_el_escritorio/menu_lugares.jpg" alt="Menú lugares" title="Menú lugares" />
 
    * Sistema: dentro de las opciones *Preferencias* y *Administración* se encuentran todas las herramientas necesarias para que adaptes Guadalinex a tus gustos y puedas controlar el funcionamiento de tu ordenador.
 
-{manual:4-_como_doy_un_paseo_por_el_escritorio:menu_sistema.jpg|Menú sistema}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/4-_como_doy_un_paseo_por_el_escritorio/menu_sistema.jpg" alt="Menú sistema" title="Menú sistema" />
 
 
 * **2- Iconos.**
@@ -32,7 +32,7 @@ Y siguiendo nuestro paseo por el polo Norte, a continuación de los menús, nos 
 
 Seguimos recorriendo a paso de pingüino la franja horizontal del panel superior, y en la parte de la derecha nos encontramos:
 
-{manual:4-_como_doy_un_paseo_por_el_escritorio:panel_superior.jpg|Panel superior}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/4-_como_doy_un_paseo_por_el_escritorio/panel_superior.jpg" alt="Panel superior" title="Panel superior" />
 
    * Icono del gestor de actualizaciones: te informa de todas las actualizaciones de tu sistema que están pendientes de realizar, y las ejecuta a través de Internet, por lo que es imprescincible una conexión.
 

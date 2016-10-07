@@ -1,0 +1,22 @@
+# Ventanas de aviso y alarmas
+
+
+En este programa de mensajería es muy común que todos los avisos que se producen para llamar tu atención sean a modo de ventanas, que aparecen por la parte derecha del panel inferior y que vuelven a plegarse pasado un corto espacio de tiempo, y que además van acompañadas de un sonido. Estas ventanas suelen avisarte de cuando un usuario se conecta o desconecta, cuando cambia su estado, cuando alguien inicia una conversación contigo, cuando te envían un zumbido reclamando tu atención, etc... Para muchos estas ventanas que aparecen y desaparecen son muy útiles, pero también puede ocurrir que haya usuarios que las encuentren molestas, no las necesiten, o simplemente no les gustan. 
+
+Si quieres anular de manera global, es decir, para todos los usuarios de tu listado, el uso de estas ventanas y el sonido de las mismas, tienes que hacer clic en el menú **Cuenta→Preferencias→Apariencia**, y desmarcar las dos casillas de verificación del apartado *Mis alertas y sonidos de eventos*.
+
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/ventanas_de_aviso.jpg" alt="Ventanas de aviso" title="Ventanas de aviso" />
+
+Si tu intención es eliminar esas ventanas de aviso pero sólo para algunos usuarios concretos, debes hacer clic con el botón derecho del ratón encima del contacto en cuestión, escoger la opción *Propiedades* y la pestaña *Preferencias*. Dentro de la ventana que se te abre, en el apartado *Ventana de avisos*, podrás modificar todos estos aspectos sobre las ventanas de aviso de ese usuario en concreto.
+
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/anular_ventanas_aviso_usuario.jpg" alt="Ventanas de aviso" title="Ventanas de aviso" />
+
+En el caso de las alarmas o avisos sonoros, para eliminarlos en el caso concreto de cada usuario, haces clic con el botón derecho del ratón encima del usuario en cuestión, seleccionas la opción *Propiedades* del menú desplegable, y después la opción *Alarmas*. Lee con atención las opciones de esa ventana y marca o desmarca las casillas de verificación que te interesan.
+
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/alarmas_.jpg" alt="Alarmas" title="Alarmas" />
+
+----
+
+**Anterior**: [Ventanas de conversación](./Ventanas_de_conversación.-[Guadalinex-V6].md)
+
+**Siguiente**: [Pidgin](./Pidgin.-[Guadalinex-V6].md)

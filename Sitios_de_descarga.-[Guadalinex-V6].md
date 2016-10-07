@@ -22,7 +22,7 @@ A continuación, puedes elegir entre tres repositorios distintos para hacer tus 
    * Centro Informático Científico de Andalucía (ftp). Repositorio alojado en un servidor.
 
 
-{manual:ventana_watermain.jpg|Sitios de descarga}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/ventana_watermain.jpg" alt="Sitios de descarga" title="Sitios de descarga" />
 
 Sólo tienes que seleccionar con un clic aquel repositorio que quieras utilizar para actualizar tu equipo, y por último haces clic en el botón *Aceptar*.
 

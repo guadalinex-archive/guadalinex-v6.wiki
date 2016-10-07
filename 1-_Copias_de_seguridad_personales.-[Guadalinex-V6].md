@@ -2,7 +2,7 @@
 =
 Para realizar copia de seguridad o de respaldo de tus archivos personales tienes que posicionarte en el panel superior del escritorio y hacer clic en el menú **Aplicaciones→Accesorios→Copias de seguridad personales (backintime).**
 
-{manual:9-_que_de_cosas_puedo_hacer:y_mas_cosas:copia_seguridad_personal.jpg|Abrir copia de seguridad personal}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/y_mas_cosas/copia_seguridad_personal.jpg" alt="Abrir copia de seguridad personal" title="Abrir copia de seguridad personal" />
 
 La utilidad más evidente de esta copia de seguridad personal se basa en realizarla cada cierto tiempo para salvar archivos o carpetas personales, por ejemplo, la carpeta *Documentos*, y así disponer de un historial que refleje como ese archivo o carpeta ha ido evolucionando en cada copia, para acceder a él en caso de pérdida, daño o consulta.
 
@@ -14,34 +14,34 @@ Una vez dentro de la ventana de *Preferencias* debes hacer clic en la pestaña *
 
  * Dónde guardar instantáneas: es decir, lo que te está pidiendo el programa es un lugar de almacenamiento donde salvar las instantáneas de tu archivo o carpeta, para ello, te recomendamos crear una carpeta nueva, despliega el menú de opciones de ese apartado, y escoge la opción *Otro*. 
 
-{manual:9-_que_de_cosas_puedo_hacer:y_mas_cosas:opcion_otro.jpg|Otro}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/y_mas_cosas/opcion_otro.jpg" alt="Otro" title="Otro" />
 
 En la ventana que se abre, selecciona por ejemplo tu carpeta personal del panel izquierdo *Lugares*, y después en la parte superior derecha de la ventana, haz clic en el botón *Crear carpeta*. Escribe directamente el nombre de la carpeta que contendrá las instantáneas, a la que vamos a llamar, por ejemplo, *Backup*, aunque puedes darle el nombre que prefieras.
 
-{manual:9-_que_de_cosas_puedo_hacer:y_mas_cosas:carpeta_backup.jpg|Carpeta backup}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/y_mas_cosas/carpeta_backup.jpg" alt="Carpeta backup" title="Carpeta backup" />
 
 
-{manual:9-_que_de_cosas_puedo_hacer:y_mas_cosas:preferencias_backup.jpg|Carpeta backup}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/y_mas_cosas/preferencias_backup.jpg" alt="Carpeta backup" title="Carpeta backup" />
 
 
 Después selecciona la carpeta *Backup* del menú desplegable del apartado *Dónde guardar instantáneas*.
 
  * Agenda programada: esta opción te permite ir salvando las instantáneas cada cierto tiempo, cada 5 minutos, cada 10 minutos, cada hora, cada día, cada semana o cada mes. Selecciona la opción temporal que más te convenga según sea la importancia de la información a salvar. También puedes tener deshabilitada esta opción.
 
-{manual:9-_que_de_cosas_puedo_hacer:y_mas_cosas:agenda_programada.jpg|Agenda programada}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/y_mas_cosas/agenda_programada.jpg" alt="Agenda programada" title="Agenda programada" />
 
 A continuación, haces clic en la pestaña *Incluir*, 
 
-{manual:9-_que_de_cosas_puedo_hacer:y_mas_cosas:pestana_incluir.jpg|Pestaña incluir}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/y_mas_cosas/pestana_incluir.jpg" alt="Pestaña incluir" title="Pestaña incluir" />
 
 donde podrás elegir las carpetas que quieres incluir en tu copia de seguridad. Para ello, haz clic en la opción *Añadir* y en la ventana que se te abre selecciona la carpeta *Documentos*, por ejemplo, o aquella que quieras incluir. Después haces clic en el botón *Abrir* y podrás comprobar como el programa ya ha incluido esa carpeta dentro de la pestaña *Incluir*.
 
-{manual:9-_que_de_cosas_puedo_hacer:y_mas_cosas:anadir_carpeta_documentos.jpg|Añadir carpetas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/y_mas_cosas/anadir_carpeta_documentos.jpg" alt="Añadir carpetas" title="Añadir carpetas" />
 
 En la parte inferior de la ventana, dispones del botón *Añadir*, para seguir incluyendo carpetas en la lista, y del botón *Quitar*, para eliminar carpetas, pero primero deberás seleccionarlas.
 
 Haz clic en el botón *Aceptar* de la ventana de *Preferencias*, y cuando vuelvas a la ventana principal del programa, deberás seleccionar en la barra de herramientas la opción *Copia de respaldo ahora*, para crear la copia de seguridad. Automáticamente aparece en el panel lateral de *Instantáneas* la fecha y la hora en la que fue creada. Si haces clic encima de la instantánea, en la parte derecha de la ventana, aparece toda la información detallada relativa a la misma. 
 
-{manual:9-_que_de_cosas_puedo_hacer:y_mas_cosas:detalles_instantanea.jpg|Instantáneas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/y_mas_cosas/detalles_instantanea.jpg" alt="Instantáneas" title="Instantáneas" />
 
 Así mismo, en la barra de herramientas, cuentas con la posibilidad de cambiarle el nombre a la instantánea y también puedes eliminarla.

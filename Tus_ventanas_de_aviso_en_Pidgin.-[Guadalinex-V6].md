@@ -5,7 +5,7 @@ En Pidgin también se realizan notificaciones a través de ventanas, pero mientr
 
 Para ello, haces clic con el botón derecho del ratón encima del contacto al que le quieres aplicar las ventanas de aviso, y escoges la opción *Añadir aviso de amigo*.
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:opciones_aviso.jpg|Añadir un aviso}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/opciones_aviso.jpg" alt="Añadir un aviso" title="Añadir un aviso" />
 
 En el apartado *Avisar cuando un amigo* de la ventana que se te abre, puedes elegir aquellas acciones que al producirse quieres que el sistema te avise abriendo una ventana, como por ejemplo, cuando tu amigo se conecta, se desconecta, envía un mensaje, se ausenta, empieza a escribir, está inactivo, etc... sólo tienes que ir marcando las casillas de verificación. 
 
@@ -13,17 +13,17 @@ Y después, no olvides marcar la casilla de verificación de la opción *Notific
 
 Debes tener en cuenta que cuantas más notificaciones tengas activadas para cada usuario, más ventanas de aviso se te van a ir abriendo, de manera, que puede que algún momento te resulte molesto tantas ventanas abriéndose y teniendo después que cerrarlas tú mismo. Por lo que te aconsejamos, que actives las opciones de aviso que consideres imprescindibles, para evitar tener toda tu pantalla llena de ventanas abiertas como estas:
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:alvaro_conectado.jpg|Ventana de aviso}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/alvaro_conectado.jpg" alt="Ventana de aviso" title="Ventana de aviso" />
 
 
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:alvaro_escribir_algo.jpg|Ventana de aviso}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/alvaro_escribir_algo.jpg" alt="Ventana de aviso" title="Ventana de aviso" />
 
 
 
 Todas estas notificaciones, van también acompañadas de sonidos o alarmas que se activan a la misma vez que esas ventanas. Para controlar esos sonidos y poder activar sólo aquellas acciones que tú quieres que suenen, haz clic dentro de la ventana *Lista de amigos* en el menú **Herramientas→Preferencias→Sonidos**, y en el apartado *Eventos de sonido* podrás elegir aquellas acciones que cuando se produzcan vayan acompañadas de un aviso de sonido, como por ejemplo, cuando se conecta un amigo, cuando se desconecta un contacto, cuando se envía un mensaje, etc...
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:avisos_de_sonido.jpg|Avisos de sonido}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/avisos_de_sonido.jpg" alt="Avisos de sonido" title="Avisos de sonido" />
 
 Cuando tengas tiempo, échale un vistazo a esa ventana de *Preferencias*, ya verás como además de las opciones de sonido, puedes configurar otros aspectos relacionados con la interfaz, las conversaciones, los emoticones, cuestiones de red, de registro de acciones, y configuración del estado *Inactivo* cuando lo estés usando. 
 

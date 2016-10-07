@@ -11,12 +11,12 @@ Para acceder a él colócate con el ratón en el panel superior del escritorio y
 
 El listado que aparece en esa ventana recoge todos los sistemas operativos que tienes instalados, así como el orden y posición en el que te aparecen en el menú de arranque. Si  te fijas bien, hay una sección comprendida entre una primera línea que comienza con una flecha hacia abajo con el texto *ATENCION: el sistema puede modificar las siguientes líneas automáticamente*, y otra línea posterior que empieza con una flecha hacia arriba con el texto *Aquí termina la sección que se actualiza automáticamente*. Esto quiere decir que lo que está comprendido entre esas dos líneas el sistema lo gestiona a su manera y automáticamente, sin que tú puedas intervenir.
 
-{manual:menu_arranque.jpg|Menú de arranque}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/menu_arranque.jpg" alt="Menú de arranque" title="Menú de arranque" />
 
 Por eso, si quieres establecer un orden en tu menú de arranque para que aparezca un sistema operativo antes que otro, tendrás que sacar de esa sección que controla el sistema la línea que comprende el nombre del sistema operativo, para ello, haces clic en la línea en cuestión y sin soltar el botón del ratón la arrastras fuera de esa sección, y así sucesivamente con todas las líneas, arrastrándolas y moviéndolas al lugar que quieres que ocupen, hasta que establezcas el orden que tú quieres que te aparezca en el menú de arranque.
 
 Otro problema que sueles encontrarte es que una vez que tienes en pantalla el menú de arranque a veces te despista y no te da tiempo a seleccionar con las teclas de navegación el sistema operativo que quieres abrir, en el caso que tengas varios, por lo que el ordenador te abre el primero de la lista por defecto, es decir, el último que se instaló. Para que no te pase más esto, puedes aumentar el tiempo que quieres que permanezca el menú de arranque en pantalla, tienes que hacer clic en el botón de *Preferencias* de la ventana y cambiarlo.
 
-{manual:preferencias_menu_arranque.jpg|Menú de arranque}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/preferencias_menu_arranque.jpg" alt="Menú de arranque" title="Menú de arranque" />
 
 Puede que en algún momento decidas eliminar o añadir sistemas operativos de la lista del menú de arranque, quizás borrar algún sistema que ya no tienes instalado en tu ordenador pero cuyo nombre sigue apareciendo en el menú de arranque. Para cuestiones de este tipo, solo tienes que seleccionar en el listado el sistema operativo concreto y utilizar los botones de *Añadir* o *Quitar*.

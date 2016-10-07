@@ -12,11 +12,11 @@ Porque al final, todos nuestros usuarios cuentan.
 
 Lo primero que debes hacer es activar las *Tecnologías de asistencia*, que son aquellas características del escritorio que te van a permitir utilizar todas las herramientas y programas de accesibilidad. Para ello, debes de hacer clic en el panel superior del escritorio en el menú **Sistema→Preferencias→Tecnologías de asistencia.**
 
-{manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad:entrar_tecnologias_asistencia.jpg|Tecnologías de asistencia}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/6-_todos_nuestros_usuarios_cuentan._accesibilidad/entrar_tecnologias_asistencia.jpg" alt="Tecnologías de asistencia" title="Tecnologías de asistencia" />
 
 En la ventana que se abre, tienes que activar la casilla de verificación de la opción *Activar las tecnologías de asistencia* y después hacer clic en el botón *Cerrar*.
 
-{manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad:ventana_tecnologias_asistencia.jpg|Tecnologías de asistencia}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/6-_todos_nuestros_usuarios_cuentan._accesibilidad/ventana_tecnologias_asistencia.jpg" alt="Tecnologías de asistencia" title="Tecnologías de asistencia" />
 
 Ya están activadas todas las funcionalidades de accesibilidad de Gnome.
 

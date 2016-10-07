@@ -7,11 +7,11 @@ Estos lanzadores son elementos que realizan una tarea específica cuando se abre
 
 Para crear un lanzador tienes que hacer clic con el botón derecho del ratón encima del panel donde quieres crearlo, y después elegir la opción *Añadir al panel*.
 
-{manual:anadir_lanzador.jpg|Añadir lanzador}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/anadir_lanzador.jpg" alt="Añadir lanzador" title="Añadir lanzador" />
 
 Puedes crear dos tipos de lanzadores:
 
-{manual:tipos_lanzadores.jpg|Tipos de lanzadores}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/tipos_lanzadores.jpg" alt="Tipos de lanzadores" title="Tipos de lanzadores" />
 
   *  Lanzador de aplicación personalizado: con esta opción puedes crear un lanzador nuevo. Imagínate, por ejemplo, que quieres tener un lanzador en el panel que te abra una dirección de página web concreta. Para poder hacer esto debes hacer clic encima del botón de *Añadir* y rellenar los recuadros blancos que se refieren a:
 
@@ -23,11 +23,11 @@ Comando: tienes que escribir la dirección de la página web concreta.
 
 Comentario: por si quieres añadir algún comentario sobre esa página por ejemplo.
 
-{manual:lanzador_personalizado.jpg|Lanzador personalizado}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/lanzador_personalizado.jpg" alt="Lanzador personalizado" title="Lanzador personalizado" />
 
   *  Lanzador de aplicaciones: creas un lanzador que abre cualquier programa del menú *Aplicaciones* del panel superior del escritorio. Sólo tienes que hacer clic en el botón de *Adelante*, seleccionar el programa concreto de la lista, y terminar haciendo clic en el botón *Añadir*.
 
-{manual:lanzador_aplicaciones.jpg|Lanzador de aplicaciones}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/lanzador_aplicaciones.jpg" alt="Lanzador de aplicaciones" title="Lanzador de aplicaciones" />
 
 No sólo es posible añadir lanzadores a los paneles, también puedes situarlos en el escritorio. Para que puedas hacer esto, haz clic con el botón derecho del ratón en cualquier sitio vacio del escritorio y escoge la opción *Crear un lanzador*.
 

@@ -9,6 +9,6 @@ Nuestro procesador de texto permite realizar cuatro tipos de enlaces a: direcci�
 
 Para crear un hiperenlace dentro de tu texto tienes que acceder al menú *Insertar* de la barra de menús y elegir la opción *Hiperenlace*.
 
-{manual:insertar_hiperenlace1.jpg|Insertar hiperenlace}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/insertar_hiperenlace1.jpg" alt="Insertar hiperenlace" title="Insertar hiperenlace" />
 
  OpenOffice.org Procesador de textos utiliza la palabra “hiperenlace” para definir este tipo de recursos, pero también lo encontrarás definido bajo términos como “enlace”, “vínculo”, “hipervínculo” o “link”. Usa el que sea más fácil para ti. Todos valen.

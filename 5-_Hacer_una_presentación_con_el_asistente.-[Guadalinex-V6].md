@@ -11,7 +11,7 @@ Como ya te hemos comentado antes el asistente de presentaciones se abre directam
 
  * Abrir una presentación existente: opción que permite abrir una presentación que ya esté hecha anteriormente.
 
-{manual:asistente1.jpg|Asistente de presentaciones}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/asistente1.jpg" alt="Asistente de presentaciones" title="Asistente de presentaciones" />
 
 
 2ª ventana:
@@ -20,7 +20,7 @@ Como ya te hemos comentado antes el asistente de presentaciones se abre directam
 
  * Medio de presentación: permite elegir entre varios formatos donde plasmar tu presentación, que pueden ser: formato original, a modo de transparencia, en papel, que salga en pantalla, o en diapositivas.
 
-{manual:asistente2.jpg|Asistente de presentaciones}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/asistente2.jpg" alt="Asistente de presentaciones" title="Asistente de presentaciones" />
 
 
 3ª ventana: 
@@ -29,6 +29,6 @@ Como ya te hemos comentado antes el asistente de presentaciones se abre directam
 
  * Tipo de presentación: se refiere concretamente al tiempo que quieres que esté la diapositiva fija antes del cambio a otra diapositiva, y al tiempo que deseas que dure la pausa entre una diapositiva y otra. Si escoges la opción *Predeterminado*, el programa especificará automáticamente estos datos por ti.
 
-{manual:asistente3.jpg|Asistente de presentaciones}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/asistente3.jpg" alt="Asistente de presentaciones" title="Asistente de presentaciones" />
 
 

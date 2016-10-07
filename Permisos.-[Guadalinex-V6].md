@@ -17,13 +17,13 @@ Otros usuarios: los demás usuarios del sistema.
 **-Cambiar permisos a tus archivos.**
 En el momento que quieras modificar los permisos asignados a un archivo debes hacer clic con el botón derecho del ratón encima del icono del archivo, y escoger la opción *Propiedades* del menú desplegable.
 
-{manual:8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios:permisos_archivos.jpg|Propiedades del archivo}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios/permisos_archivos.jpg" alt="Propiedades del archivo" title="Propiedades del archivo" />
 
 En la ventana que se te abre tienes que entrar en la pestaña *Permisos*.
 
 Ahí puedes modificar los permisos sobre ese archivo que van a tener el propietario de dicho archivo, los grupos de usuarios, y el resto de usuarios del sistema. Estos permisos podrán ser: 
 
-{manual:8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios:permisos.jpg|Permisos}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios/permisos.jpg" alt="Permisos" title="Permisos" />
 
    * Ninguno: no se puede acceder al contenido de ese archivo.
 
@@ -40,13 +40,13 @@ Cuando otorgas permisos a un grupo de usuario sobre un archivo, ten en cuenta qu
 **-Cambiar permisos a tus carpetas.**
 Al igual que con los archivos, para cambiar los permisos de una carpeta, debes hacer clic con el botón derecho del ratón sobre el icono de la carpeta, escoges la opción *Propiedades*
 
-{manual:8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios:propiedades_carpetas.jpg|Propiedades de la carpeta}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios/propiedades_carpetas.jpg" alt="Propiedades de la carpeta" title="Propiedades de la carpeta" />
 
 y después entras en la pestaña *Permisos*.
 
 Los permisos que se le pueden conceder a una carpeta son:
 
-{manual:8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios:permisos_carpetas.jpg|Permisos}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios/permisos_carpetas.jpg" alt="Permisos" title="Permisos" />
 
    * Ninguno: no se puede acceder al contenido de esa carpeta.
    * Sólo listar archivos: los usuarios podrán ver el contenido de la carpeta, los archivos que contiene, pero no puede abrir ninguno de esos archivos. 

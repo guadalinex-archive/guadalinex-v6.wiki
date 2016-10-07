@@ -17,15 +17,15 @@ En los dos casos se abrirá el administrador de archivos Nautilus, para que pued
 **-Importar desde un CD de música.**
 Si introduces en el lector un Cd de música para importar esas canciones a la fonoteca de Rhythmbox, primero aparece un mensaje que avisa de que el ordenador ha detectado un CD de sonido y a continuación te pregunta como quieres abrir el disco de sonido,
 
-{manual:9-_que_de_cosas_puedo_hacer:multimedia:cd_de_sonido.jpg|CD de sonido}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/cd_de_sonido.jpg" alt="CD de sonido" title="CD de sonido" />
  
 debes escoger la opción *Abrir Reproductor de música (Rhythmbox)*.
 
-{manual:9-_que_de_cosas_puedo_hacer:multimedia:entrar_rhythmbox_desde_cd.jpg|CD de sonido}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/entrar_rhythmbox_desde_cd.jpg" alt="CD de sonido" title="CD de sonido" />
 
 Una vez dentro del programa, en el panel lateral de la lista de fuentes o secciones, aparece una opción que se llama *Dispositivo* ,y que hace referencia a tu lector de CD. Haz clic sobre esa opción y verás aparecer las canciones del CD en el cuadro central de la ventana. Ya estás visualizando el contenido del CD, ahora, lo único que te queda por hacer es importar esas canciones desde el CD al reproductor. Para ello, colócate con el ratón encima del título del CD que aparece en la sección *Dispositivo*, haces clic con el botón derecho del ratón, y selecciona la opción *Extraer a la fonoteca*.
 
-{manual:9-_que_de_cosas_puedo_hacer:multimedia:extraer_fonoteca.jpg|Extraer a la fonoteca}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/extraer_fonoteca.jpg" alt="Extraer a la fonoteca" title="Extraer a la fonoteca" />
 
 También puedes hacer lo mismo haciendo clic en el botón *Extraer* que aparece en la barra de herramientas. 
 
@@ -37,9 +37,9 @@ Cuando quieras eliminar de tu fonoteca canciones por cualquier motivo dispones d
 
 Opción *Eliminar*: seleccionas la canción que quieres borrar, haces clic con el botón derecho del ratón encima de ella, y escoges la opción *Eliminar*. Si eliges esta opción vas a eliminar la pista de la base de datos de la fonoteca de Rhythmbox, pero permanecerá en la parte del disco duro del ordenador donde la tenías guardada.
 
-{manual:9-_que_de_cosas_puedo_hacer:multimedia:eliminar_cancion_.jpg|Eliminar canción}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/eliminar_cancion_.jpg" alt="Eliminar canción" title="Eliminar canción" />
 
 Opción *Mover a la papelera*: seleccionas la canción que quieres borrar, haces clic con el botón derecho del ratón encima de ella, y escoges la opción *Mover a la papelera*. Si eliges esta opción vas a borrar la pista de la base de datos de la fonoteca, pero además, la vas a eliminar de la parte del disco duro del ordenador donde la tenías guardada y la mandarás a la papelera.
 
-{manual:9-_que_de_cosas_puedo_hacer:multimedia:mover_cancion_papelera.jpg|Mover canción a la papelera}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/mover_cancion_papelera.jpg" alt="Mover canción a la papelera" title="Mover canción a la papelera" />
 

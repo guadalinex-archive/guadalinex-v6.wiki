@@ -46,6 +46,6 @@ A continuación te mostraremos, a modo de ejemplo, algunos *Atajos* que puedes u
 
 Si quieres comprobar estos y otros *Atajos* que te ofrece Guadalinex puedes hacer clic en **Sistema→Preferencias→Combinaciones de teclas**. 
 
-{manual:combinaciones_teclas.jpg|Combinaciones de teclas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/combinaciones_teclas.jpg" alt="Combinaciones de teclas" title="Combinaciones de teclas" />
 
 Además, en esta ventana puedes crear tus propios *Atajos* personalizados para aquellas acciones que realices con mucha frecuencia, sólo tienes que seleccionar la tarea concreta y escribir la tecla o combinación de teclas a las que asocias el *Atajo*.

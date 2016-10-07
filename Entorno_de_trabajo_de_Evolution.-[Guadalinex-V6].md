@@ -5,19 +5,19 @@ Como la mayoría de programas que tienes en tu ordenador, nuestro cliente de cor
 
    * Barra de título: espacio destinado a mostrar el título de la ventana, que engloba el nombre de la carpeta del programa que tienes abierta, y el nombre del programa que estás utilizando, en este caso, Evolution. En la barra de título se encuentran los botones para minimizar, maximizar, o cerrar la ventana.
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:barra_titulo_evolution.jpg|Barra de título}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/barra_titulo_evolution.jpg" alt="Barra de título" title="Barra de título" />
 
    * Barra de menús: espacio situado debajo de la barra de título. Contiene una serie de opciones a elegir por el usuario para realizar la mayoría de tareas en nuestro cliente de correo. Estas opciones se recogen a modo de 7 menús desplegables: Archivo, Editar, Ver, Carpeta, Mensaje, Buscar, y Ayuda.
  
-{manual:9-_que_de_cosas_puedo_hacer:internet:barra_menus_evolution.jpg|Barra de menús}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/barra_menus_evolution.jpg" alt="Barra de menús" title="Barra de menús" />
 
    * Barra de iconos: esta barra contiene tareas que pueden realizarse desde la barra de menús, pero aquí están repetidas y representadas como iconos resumiendo las tareas que más se utilizan en Evolution y para que las tengas más a mano.
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:barra_iconos_evolution.jpg|Barra de iconos}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/barra_iconos_evolution.jpg" alt="Barra de iconos" title="Barra de iconos" />
 
 Nuevo: como puedes intuir, este menú desplegable se utiliza para abrir o comenzar cualquier elemento o tarea nueva en el programa, del tipo mensajes, tareas, contactos, citas, carpetas, notas, etc... para realizar cualquier acción nueva en Evolution tendrás que desplegar este menú y elegir la opción que te interese.
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:boton_nuevo.jpg|Nuevo}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/boton_nuevo.jpg" alt="Nuevo" title="Nuevo" />
 
 Enviar/Recibir: se utiliza para actualizar el programa antes de que pase el tiempo que tienes establecido para que se actualice automáticamente, ese tiempo que especificaste en la ventana de *Opciones de recepción* del asistente de configuración, de manera que manda algún correo que tenga en cola esperando para ser mandado, y también añade algún correo nuevo que hayas podido recibir.
 
@@ -50,12 +50,12 @@ Siguiente: te enseña el correo siguiente al que estás leyendo.
 
 Mostrar: todos los mensajes, mensajes no leídos, mensajes no etiquetados, mensajes etiquetados (Importante, trabajo, personal,...), mensajes leídos, mensajes recientes, etc... estas son algunas de las opciones por las que puedes buscar entre tus mensajes.
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:mostrar.jpg|Barra de búsqueda}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/mostrar.jpg" alt="Barra de búsqueda" title="Barra de búsqueda" />
 
 Buscar: solo tienes que escribir el término de búsqueda y seleccionar el criterio de esa búsqueda haciendo clic en el icono con forma de prismáticos, es decir, escoger si quieres que genere una búsqueda intentando localizar ese término dentro del texto del asunto o el remitente, el destinatario, el mensaje, el asunto, el remitente, o el cuerpo del mensaje. A la derecha del recuadro blanco de *Buscar*, puedes elegir si quieres realizar esa búsqueda en la carpeta actual, en la cuenta actual, en todas las cuentas, o en el mensaje actual. En realidad, todas estas opciones son lo que se llaman *Filtros* de búsqueda que te proporciona Evolution para que tu proceso de buscar el correo que te interesa sea mucho más rápido y preciso, intentando reducir al máximo el número de correos entre los que tiene que  buscar el programa.
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:buscar_evolution.jpg|Barra de búsqueda}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/buscar_evolution.jpg" alt="Barra de búsqueda" title="Barra de búsqueda" />
 
    * Panel lateral: situado en el lateral izquierdo de la ventana. Contiene las secciones más importantes de Evolution, donde se recogen las tareas que puedes realizar con este cliente de correo y que lo diferencia de los demás. Estas secciones se dividen en : Correo, Contactos, Calendarios, Notas, y Tareas.
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:panel_lateral_evolution.jpg|Panel lateral}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/panel_lateral_evolution.jpg" alt="Panel lateral" title="Panel lateral" />

@@ -17,30 +17,30 @@ Una vez que tengas en pantalla aquello que quieres capturar a modo de foto, sól
 
 De forma automática aparece en tu pantalla una ventana con la imagen de la captura que acabas de tomar, y la posibilidad de dar nombre a esa captura y guardarla en tu ordenador en la carpeta o lugar que prefieras.
 
-{manual:9-_que_de_cosas_puedo_hacer:graficos:guardar_captura.jpg|Guardar captura}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/graficos/guardar_captura.jpg" alt="Guardar captura" title="Guardar captura" />
 
 
 
 * 2- Captura de pantalla a través del menú *Aplicaciones*.**
 Una vez que hayas accedido al programa de capturas a través del menú **Aplicaciones→Accesorios→Capturar pantalla (gnome-screenshot)**, 
 
-{manual:9-_que_de_cosas_puedo_hacer:graficos:entrar_captura.jpg|Captura de pantalla}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/graficos/entrar_captura.jpg" alt="Captura de pantalla" title="Captura de pantalla" />
 
 se te abrirá una ventana con varias opciones de tipos de capturas:
 
-{manual:9-_que_de_cosas_puedo_hacer:graficos:tipos_captura.jpg|Tipos de captura}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/graficos/tipos_captura.jpg" alt="Tipos de captura" title="Tipos de captura" />
 
    * Capturar el escritorio completo: te permite hacer una captura del escritorio con todos sus elementos, iconos, paneles, así como las ventanas que tengas abiertas.
 
-{manual:9-_que_de_cosas_puedo_hacer:graficos:escritorio_completo.jpg|Captura de escritorio completo}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/graficos/escritorio_completo.jpg" alt="Captura de escritorio completo" title="Captura de escritorio completo" />
 
    * Capturar la ventana actual: con esta opción puedes realizar una captura de la ventana que tengas abierta en un primer plano en el escritorio.
 
-{manual:9-_que_de_cosas_puedo_hacer:graficos:ventana_actual.jpg|Captura de ventana actual}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/graficos/ventana_actual.jpg" alt="Captura de ventana actual" title="Captura de ventana actual" />
 
    * Capturar el área seleccionada: te permite hacer una captura de una parte o sección determinada de la pantalla. Pero primero debes hacer la selección del área que quieres capturar, haciendo clic con el botón izquierdo del ratón y sin soltar arrastrándolo para realizar la selección.
 
-{manual:9-_que_de_cosas_puedo_hacer:graficos:area_seleccionada.jpg|Captura de área seleccionada}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/graficos/area_seleccionada.jpg" alt="Captura de área seleccionada" title="Captura de área seleccionada" />
 
 
 

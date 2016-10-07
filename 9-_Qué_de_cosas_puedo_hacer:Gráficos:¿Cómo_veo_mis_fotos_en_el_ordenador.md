@@ -10,11 +10,11 @@ En primer lugar, entra en el programa F-Spot, puedes hacerlo de dos formas disti
    * Conectar tu cámara: tienes que conectar tu cámara al ordenador con el cable USB. Una vez que la conectas, el ordenador tiene que detectarla, cuando lo haga, te aparecerá en pantalla una ventana que te avisa de que has introducido  un soporte con fotos digitales, y te pregunta que es lo que quieres hacer a continuación,
  
 
-{manual:9-_que_de_cosas_puedo_hacer:graficos:conectar_camara.jpg|Conectar cámara}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/graficos/conectar_camara.jpg" alt="Conectar cámara" title="Conectar cámara" />
 
 tienes varias opciones: no hacer nada, Abrir carpeta, Abrir gestor de fotos F-Spot, y Abrir con otra aplicación.
 
-{manual:9-_que_de_cosas_puedo_hacer:graficos:abrir_camara_f-spot.jpg|Conectar cámara}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/graficos/abrir_camara_f-spot.jpg" alt="Conectar cámara" title="Conectar cámara" />
 
    * Menú *Aplicaciones*: Colocándote en el panel superior del escritorio y haciendo clic en **Aplicaciones→Gráficos→Gestor de fotos F-spot.**
 

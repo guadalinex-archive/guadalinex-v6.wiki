@@ -11,11 +11,11 @@ Lo primero que debes hacer es añadir un proveedor de podcasts, es decir, decirl
 
 Para ello, en el panel lateral, colócate encima de la sección *Podcasts*, haz clic con el botón derecho del ratón, y escoge la opción *Proveedor de podcasts nuevo*.
 
-{manual:9-_que_de_cosas_puedo_hacer:multimedia:proveedor_podcasts_nuevo.jpg|Nuevo proveedor}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/proveedor_podcasts_nuevo.jpg" alt="Nuevo proveedor" title="Nuevo proveedor" />
 
 En la ventana que te aparece tienes que escribir la dirección web del proveedor y hacer clic en el botón *Añadir*.
 
-{manual:9-_que_de_cosas_puedo_hacer:multimedia:url_proveedor.jpg|URL del proveedor}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/url_proveedor.jpg" alt="URL del proveedor" title="URL del proveedor" />
 
 A partir de este momento Rhythmbox buscará la lista de los episodios de ese proveedor, y descargará el último que se ha creado.
 
@@ -24,7 +24,7 @@ A partir de este momento Rhythmbox buscará la lista de los episodios de ese pro
 
 Cuando estás en la sección *Podcasts*, te aparecen botones nuevos propios de esa sección, como los botones de *Proveedores* y *Episodios* colocados en la barra de búsqueda, y a través de los cuales puedes ir localizando los episodios que quieras escuchar, o los proveedores que quieras modificar.
 
-{manual:9-_que_de_cosas_puedo_hacer:multimedia:proveedor_anadido.jpg|Proveedor añadido}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/proveedor_anadido.jpg" alt="Proveedor añadido" title="Proveedor añadido" />
 
 
 **-Actualizar el proveedor.**
@@ -32,7 +32,7 @@ Si quieres saber si se han editado nuevos episodios en tu podcasts, tienes que h
 
 Como puedes ver, desde el botón derecho del ratón y haciendo clic encima de un proveedor puedes realizar algunas tareas básicas que harás con frecuencia, por ejemplo, actualizar toda la lista de proveedores, añadir un nuevo proveedor, 
 
-{manual:9-_que_de_cosas_puedo_hacer:multimedia:boton_derech_proveedor.jpg|Botón derecho}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/boton_derech_proveedor.jpg" alt="Botón derecho" title="Botón derecho" />
 
 y la opción *Borrar proveedor de Podcasts*, que te permite borrar un proveedor de dos formas diferentes:
 
@@ -40,5 +40,5 @@ y la opción *Borrar proveedor de Podcasts*, que te permite borrar un proveedor 
 
    * Opción *Borrar proveedor y archivos*: con esta opción borrarás tanto el proveedor como los episodios que haya generado.
 
-{manual:9-_que_de_cosas_puedo_hacer:multimedia:borrar_proveedor.jpg|Borrar proveedor}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/borrar_proveedor.jpg" alt="Borrar proveedor" title="Borrar proveedor" />
 

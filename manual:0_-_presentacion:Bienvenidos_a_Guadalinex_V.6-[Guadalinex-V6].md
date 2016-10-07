@@ -18,4 +18,4 @@ BIENVENIDOS A GUADALINEX V.6.
 
 
 
-{manual:0_-_presentacion:guadalinex_v6_buho.jpg|Mascota de Guadalinex V.6}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/0_-_presentacion/guadalinex_v6_buho.jpg" alt="Mascota de Guadalinex V.6" title="Mascota de Guadalinex V.6" />

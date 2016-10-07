@@ -1,0 +1,1 @@
+   *  Tipos, extensiones más utilizadas.

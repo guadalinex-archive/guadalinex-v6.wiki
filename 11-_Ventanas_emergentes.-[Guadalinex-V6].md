@@ -7,7 +7,7 @@ Para que no te ocurra esto, tu navegador Firefox incluye un sistema para evitar 
 
 Para ello accede a la barra de menús y haces clic en **Editar→Preferencias→Contenido→Bloquear ventanas emergentes**. Si marcas la casilla, el navegador bloquea las ventanas emergentes para que no se abran, y si desmarcas la casilla, entonces anulas el bloqueo de las ventanas emergentes.
 
-{manual:ventanas_emergentes.jpg|Ventanas emergentes}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/ventanas_emergentes.jpg" alt="Ventanas emergentes" title="Ventanas emergentes" />
 
 También puedes hacer excepciones y especificar aquella dirección web en la que se permite abrir ventanas emergentes cuando están bloqueadas.
 

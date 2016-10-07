@@ -13,17 +13,17 @@ Si sigues otras maneras de agrupar usuarios, por ejemplo, reunirlos a todos en e
 
 
 **-Crear grupos principales**: en primer lugar para entrar en la ventana desde la cual puedes gestionar grupos de usuarios haz clic en el panel superior del escritorio en el menú **Sistema→Administración→Usuarios y Grupos**. 
-{manual:8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios:entrar_usuarios.jpg|Crear grupos de usuarios}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios/entrar_usuarios.jpg" alt="Crear grupos de usuarios" title="Crear grupos de usuarios" />
 
 A continuación debes hacer clic en el botón *Desbloquear* y el sistema te pedirá tu contraseña para que puedas convertirte en usuario root y poder crear un grupo. 
 
 Sigue  haciendo clic en el botón *Gestionar grupos* y después en *Añadir grupo*. 
 
-{manual:8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios:modificar_usuarios.jpg|Gestionar grupos}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios/modificar_usuarios.jpg" alt="Gestionar grupos" title="Gestionar grupos" />
 
 Se te abrirá una ventana donde tienes que rellenar datos acerca del *Nombre del grupo*, el *ID del grupo* dejas el que haya asignado el sistema por defecto, y seleccionas del listado los usuarios que quieres que formen parte del grupo marcando la casilla de verificación correspondiente.
 
-{manual:8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios:crear_grupo.jpg|Crear grupo de usuarios}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios/crear_grupo.jpg" alt="Crear grupo de usuarios" title="Crear grupo de usuarios" />
 
 **-Modificar y borrar grupos de usuarios**: Posteriormente a la creación del grupo, cuando quieras añadir o quitar a un usuario de ese grupo, tienes que hacer clic en el botón *Gestionar grupo*, seleccionas un grupo de la lista y haces clic en el botón *Propiedades*, luego sólo tienes que marcar la casilla de verificación del usuario que quieras añadir, y desmarcar la casilla del usuario que quieras eliminar del grupo.  
 Si quieres borrar grupos de usuarios tienes que hacer clic en el botón *Gestionar grupos*, seleccionar en el listado el grupo que quieres eliminar, y seguir haciendo clic en el botón *Borrar* que está colocado en la parte derecha de la ventana. Podrás observar que después de hacer esto el grupo de usuarios ya no aparece en el listado.

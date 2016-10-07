@@ -11,19 +11,19 @@ apt:*nombre del programa
 
 es decir, que si tu propósito, por ejemplo, es instalar el grabador de CD/DVD K3b, sólo tendrás que escribir en la barra de navegación  apt:*k3b  y luego pulsar la tecla *Intro*.
 
-{manual:barra_navegacion_apt.jpg|Instalar programa}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/barra_navegacion_apt.jpg" alt="Instalar programa" title="Instalar programa" />
 
 Te aparecerá una ventana que te pregunta si deseas instalar el software adicional, debes hacer clic en el botón “Sí”.
 
 En el caso de que el programa que quieras instalar ya esté instalado en tu ordenador y no te hubieras dado cuenta, el sistema te avisará con una ventana adicional que te informa de que ese paquete ya está instalado.
 
-{manual:paquete_ya_instalado.jpg|Paquete ya instalado}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/paquete_ya_instalado.jpg" alt="Paquete ya instalado" title="Paquete ya instalado" />
 
 A continuación, como vas a realizar tareas de administración debes convertirte en administrador del sistema, para ello sólo tienes que introducir tu contraseña.
 
 Después te aparecerá la ventana de descarga del programa que vas a instalar y se procederá a su instalación.
 
-{manual:descargando_k3b.jpg|Descarga de programa}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/descargando_k3b.jpg" alt="Descarga de programa" title="Descarga de programa" />
 
 No debes preocuparte sobre si este modo rápido de descarga e instalación de programas es igual de seguro y estable que la opción *Añadir y Quitar* del menú *Aplicaciones*, o el gestor de paquetes Synaptic, ya que con este sistema la descarga de tu programa se realiza desde los repositorios oficiales de Guadalinex.
 

@@ -8,7 +8,7 @@ Nosotros incluimos este reproductor de serie por la variedad de formatos que rec
 
 Para entrar a nuestro reproductor de vídeo VLC, debes hacer clic en el panel superior del escritorio, en el menú **Aplicaciones→Sonido y vídeo→Reproductor de vídeo (VLC).**
 
-{manual:9-_que_de_cosas_puedo_hacer:multimedia:entrar_vlc.jpg|Entrar a VLC}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/entrar_vlc.jpg" alt="Entrar a VLC" title="Entrar a VLC" />
 
 
    * [Insertar DVD.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Insertar_DVD.-%5BGuadalinex-V6%5D)

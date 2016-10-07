@@ -7,8 +7,8 @@ Tu navegador te ofrece la posibilidad de elegir diferentes opciones tanto para c
 
 Para ver todas esas opciones relacionadas con la privacidad en la red tienes que hacer clic en **Editar→Preferencias→Privacidad**. Podrás controlar con un simple clic cuestiones relacionadas con el historial, las cookies y datos privados.
 
-{manual:privacidad.jpg|Privacidad}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/privacidad.jpg" alt="Privacidad" title="Privacidad" />
 
 Y si lo que quieres es gestionar todo lo relacionado con la seguridad en la red tienes que hacer clic en **Editar→Preferencias→Seguridad**. Ahí podrás elegir opciones relacionadas con ataques no autorizados, páginas fraudulentas o cuestiones referidas a las contraseñas que uses.
 
-{manual:seguridad.jpg|Seguridad}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/seguridad.jpg" alt="Seguridad" title="Seguridad" />

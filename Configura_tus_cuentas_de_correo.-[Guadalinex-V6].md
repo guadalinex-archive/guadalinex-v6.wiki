@@ -6,11 +6,11 @@ En el apartado anterior te hemos explicado las tareas que puedes realizar en est
 
 Para ello, debes estar dentro de la sección *Correo* y hacer clic en la barra de iconos en el menú **Nuevo→Mensaje de correo.**
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:mensaje_nuevo_evolution.jpg|Nuevo correo}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/mensaje_nuevo_evolution.jpg" alt="Nuevo correo" title="Nuevo correo" />
 
 A continuación, se te abrirá una ventana independiente que corresponde al mensaje que vas a redactar y luego enviar.
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:redactar_correo.jpg|Redactar correo}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/redactar_correo.jpg" alt="Redactar correo" title="Redactar correo" />
 
 Esa ventana contiene una barra de iconos con las tareas propias que se incluyen en cualquier cuenta de correo electrónico: Enviar mensaje, guardar borrador, adjuntar archivos, deshacer cambios previos, rehacer los cambios previamente deshechos, cortar, y copiar.
 
@@ -24,11 +24,11 @@ Las opciones relacionadas con todas las tareas que te permite el programa realiz
 
 Haciendo clic, dentro de la sección de *Correo*, en la barra de menús en el menú *Mensaje*.
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:menu_mensaje.jpg|Menú mensaje}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/menu_mensaje.jpg" alt="Menú mensaje" title="Menú mensaje" />
 
 Haciendo clic con el botón derecho del ratón encima del mensaje concreto con el que quieras realizar alguna acción.
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:mensaje_boton_derecho.jpg|Menú mensaje}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/mensaje_boton_derecho.jpg" alt="Menú mensaje" title="Menú mensaje" />
 
 
 
@@ -37,8 +37,8 @@ Para que puedas gestionar y cambiar todos los aspectos que tienen que ver con la
 
 Opciones de correo: para entrar en esta sección debes hacer clic en la barra de menús en **Editar→Preferencias**, y seleccionar las *Opciones de correo*. Como puedes observar en la ventana que se te abre hay varias pestañas referidas a : aspectos generales, correos HTML, etiquetas, cabeceras, SPAM, contactos automáticos, calendario y tareas. Para que te hagas una idea, desde aquí podrás gestionar y modificar el tipo de letra que usas en tus mensajes, la presentación de dichos mensajes, la carga de imágenes y animaciones, clasificar tus correos por etiquetas y colores, añadir o quitar las cabeceras de los correos, librarte de los SPAM, sincronizar la información de tu lista de contactos con el programa de mensajería instantánea Pidgin, etc...
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:opciones_de_correo.jpg|Opciones de correo}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/opciones_de_correo.jpg" alt="Opciones de correo" title="Opciones de correo" />
 
 Preferencias de editor: entra en esta sección haciendo clic en la barra de menús en Editar→Preferencias, y seleccionando la opción *Preferencias de editor*. Encontrarás tres pestañas en la ventana que hacen referencia a : aspectos generales, firmas, y ortografía. Estas pestañas contienen opciones sobre como gestionar la forma que tiene tu mensaje cuando vas a redactarlo. Puedes cambiar aspectos como el estilo del reenvío, el estilo de  respuesta, las alertas, diseñar una firma personal que aparecerá al final del texto de los mensajes que envíes, comprobar la ortografía mientras redactas un correo, etc...
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:preferencias_del_editor.jpg|Preferencias del editor}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/preferencias_del_editor.jpg" alt="Preferencias del editor" title="Preferencias del editor" />

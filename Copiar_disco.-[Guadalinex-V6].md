@@ -7,11 +7,11 @@ Esta opción sólo es válida en el caso de que tu equipo tenga dos cajetines, u
 
 Si tú eres de los que tienes dos cajetines en tu máquina, uno para el lector de CD o DVD, y otro para la grabadora, para copiar de disco a disco selecciona la opción *Copiar disco* si acabas de acceder al programa, y si estás dentro entra en el menú **Proyecto→Nuevo Proyecto→Copiar Disco.**
 
-{manual:10-_que_de_cosas_puedo_hacer:y_mas_cosas:abrir_proyecto_copia.jpg|Abrir un proyecto de copiar disco}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/10-_que_de_cosas_puedo_hacer/y_mas_cosas/abrir_proyecto_copia.jpg" alt="Abrir un proyecto de copiar disco" title="Abrir un proyecto de copiar disco" />
 
 Se abrirá una ventana con las *Opciones de copia de CD/DVD* y ahí debes buscar y seleccionar el CD o DVD que quieres copiar, y el tipo de disco virgen que vas a usar para grabar.
 
-{manual:10-_que_de_cosas_puedo_hacer:y_mas_cosas:opciones_copia_disco.jpg|Opciones de copiar disco.}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/10-_que_de_cosas_puedo_hacer/y_mas_cosas/opciones_copia_disco.jpg" alt="Opciones de copiar disco." title="Opciones de copiar disco." />
 
 Una vez que hayas terminado, haces clic en el botón *Copiar*.
 

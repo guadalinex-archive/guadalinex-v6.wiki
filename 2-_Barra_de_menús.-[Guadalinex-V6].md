@@ -3,7 +3,7 @@
 
 Espacio situado debajo de la barra de título. Contiene una serie de opciones a elegir por el usuario para realizar determinadas tareas en el entorno de las páginas web que visites. Estas opciones se recogen a modo de 7 menús desplegables que vamos a resumirte a continuación:
 
-{manual:barra_menus_firefox.jpg|Barra de menús}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/barra_menus_firefox.jpg" alt="Barra de menús" title="Barra de menús" />
 
    * Archivo: entre otras opciones, te ofrece la posibilidad de:
 
@@ -26,11 +26,11 @@ Abrir otra pestaña nueva, y tener todas las páginas que tienes abiertas a modo
 
 Para guardar una dirección de una página web en marcadores y tenerla a mano siempre que quieras, empieza a navegar, y cuando encuentres algún sitio web que te interese especialmente ve a la barra de menús y haz clic en **Marcadores→Añadir esta página a marcadores**, y una vez que has guardado la dirección de la página ya solo tienes que acceder al menú *Marcadores* cada vez que quieras consultarla.
 
-{manual:marcadores.jpg|Añadir marcadores}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/marcadores.jpg" alt="Añadir marcadores" title="Añadir marcadores" />
 
 Este menú también te da la opción de gestionar tus marcadores clasificándolos en carpetas, para que puedas tenerlos organizados por temas. Esta opción es muy útil cuando tienes muchas direcciones en marcadores, para así poder encontrarlas más rápidamente. Para gestionar tus marcadores tienes que hacer clic en **Marcadores→Organizar marcadores**. 
 
-{manual:organizar_marcadores.jpg|Organizar marcadores}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/organizar_marcadores.jpg" alt="Organizar marcadores" title="Organizar marcadores" />
 
   *  Herramientas: ofrece información sobre las descargas que has realizado de la red, complementos que puedes instalar en tu ordenador relacionados con Internet, un registro de los errores que se han producido al cargar las páginas, información sobre la página que estás consultando, etc...
 

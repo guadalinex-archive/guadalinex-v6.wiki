@@ -3,11 +3,11 @@
 
 Puede que el tipo de letra que usa el sistema por defecto en los programas, el escritorio, los documentos, etc... no sea de tu agrado o simplemente necesites cambiarla, pues si te decides a modificar el tipo de letra de algún elemento de tu ordenador sólo tienes que hacer clic en el panel superior del escritorio en el menú **Sistema→Preferencias→Apariencia→Tipografía**.
 
-{manual:abrir_tipografia.jpg|Tipo de letra}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/abrir_tipografia.jpg" alt="Tipo de letra" title="Tipo de letra" />
 
 Si observas la ventana que se te abre te permite modificar el tipo de letra en:
 
-{manual:pestana_tipografia.jpg|Tipo de letra}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/pestana_tipografia.jpg" alt="Tipo de letra" title="Tipo de letra" />
 
    * Aplicación: Modifica el tipo de letra de todos los programas, pero no se refiere al tipo de letra del texto que escribas dentro de determinados programas, sino al tipo de letra  de las pestañas de los menús, de las ventanas, etc... de todo lo que engloba el entorno de trabajo del programa.
    * Documentos: esta opción, en realidad, afecta a pocos programas de tu sistema.
@@ -18,4 +18,4 @@ Si observas la ventana que se te abre te permite modificar el tipo de letra en:
  
 Si haces clic en cualquiera de los recuadros comprobarás que puedes cambiar el tipo de letra, el estilo y hasta el tamaño.
 
-{manual:eleccion_letra.jpg|Tipo de letra}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/eleccion_letra.jpg" alt="Tipo de letra" title="Tipo de letra" />

@@ -4,7 +4,7 @@ La accesibilidad en el teclado está pensada para ofrecer ayuda a todas aquellas
 
 Para configurar la accesibilidad en el teclado, tienes que hacer clic en el panel superior del escritorio en el menú **Sistema→Preferencias→Teclado→Accesibilidad.**
 
-{manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad:accesibilidad_teclado_2.jpg|Accesibilidad teclado}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/6-_todos_nuestros_usuarios_cuentan._accesibilidad/accesibilidad_teclado_2.jpg" alt="Accesibilidad teclado" title="Accesibilidad teclado" />
 
 Permite seleccionar funcionalidades como:
 
@@ -16,7 +16,7 @@ El atajo de teclado Mayús automáticamente selecciona todas las opciones de las
 
 Para desactivar las teclas persistentes debes pulsar de nuevo cinco veces seguidas la tecla Mayús. Confirma en la ventana que te aparece que quieres desactivarlas.
 
-{manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad:desactivar_teclas_persistentes.jpg|Desactivar teclas persistentes}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/6-_todos_nuestros_usuarios_cuentan._accesibilidad/desactivar_teclas_persistentes.jpg" alt="Desactivar teclas persistentes" title="Desactivar teclas persistentes" />
 
 
    * Teclas lentas: para que tu teclado sólo acepte las teclas pulsadas durante cierto tiempo. El *Retardo*  controla la duración para la que debes pulsar y mantener una tecla antes de que el sistema la acepte. Este aspecto de la característica beneficia a los usuarios que frecuentemente  presionan teclas que no tratan de pulsar.

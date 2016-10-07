@@ -9,24 +9,24 @@ Así que lo lógico sería que dentro de tu carpeta personal tengas carpetas que
 A modo de ejemplo, vamos a enseñarte como crear carpetas en tu escritorio y en tu carpeta personal. Una vez que hayas aprendido esto, te resultará muy fácil hacerlo en otras partes del sistema.
 
 *-Escritorio:** para crear una carpeta nueva tienes que hacer clic con el botón derecho del ratón en cualquier espacio vacío, y escoger la opción *Crear una carpeta* del menú desplegable.
-{manual:7-_como_manejo_y_organizo_mis_archivos_y_carpetas:crear_carpeta_escritorio.jpg|Crear carpeta}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/7-_como_manejo_y_organizo_mis_archivos_y_carpetas/crear_carpeta_escritorio.jpg" alt="Crear carpeta" title="Crear carpeta" />
 
 A continuación aparecerá el icono de la carpeta nueva resaltado en color negro y que por defecto se llamará *Carpeta sin título*. Mientras esté en color negro puedes escribir directamente el nombre que le quieres dar,
 
-{manual:7-_como_manejo_y_organizo_mis_archivos_y_carpetas:carpeta_sin_titulo.jpg|Carpeta sin título}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/7-_como_manejo_y_organizo_mis_archivos_y_carpetas/carpeta_sin_titulo.jpg" alt="Carpeta sin título" title="Carpeta sin título" />
 
 pero si te has equivocado o has pulsado alguna tecla sin querer, verás que ya no está en color negro y no puedes ponerle nombre, no te preocupes, siempre puedes renombrarla. Para ello, posiciónate con el ratón encima de la carpeta, haces clic con el botón derecho del ratón, y selecciona la opción *Renombrar*, ahora vuelve a estar en color negro y lista para que le des un nombre.
 
-{manual:7-_como_manejo_y_organizo_mis_archivos_y_carpetas:renombrar.jpg|Renombrar}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/7-_como_manejo_y_organizo_mis_archivos_y_carpetas/renombrar.jpg" alt="Renombrar" title="Renombrar" />
 
 
 **-Carpeta personal:** te proponemos dos formas de crear una carpeta:   * Botón derecho del ratón: tienes que hacer lo mismo que te hemos explicado antes en el caso del escritorio, haces clic con el botón derecho del ratón en un espacio vacío dentro de la carpeta personal, y seleccionas la opción *Crear una carpeta*.
 
-{manual:7-_como_manejo_y_organizo_mis_archivos_y_carpetas:carpeta_en_carpeta_personal.jpg|Crear una carpeta}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/7-_como_manejo_y_organizo_mis_archivos_y_carpetas/carpeta_en_carpeta_personal.jpg" alt="Crear una carpeta" title="Crear una carpeta" />
 
    * Menú *Archivo*: te colocas con el ratón en la barra de menús y haces clic en el menú **Archivo→Crear una carpeta**.
 
-{manual:7-_como_manejo_y_organizo_mis_archivos_y_carpetas:crear_carpeta_menu_archivo.jpg|Crear una carpeta}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/7-_como_manejo_y_organizo_mis_archivos_y_carpetas/crear_carpeta_menu_archivo.jpg" alt="Crear una carpeta" title="Crear una carpeta" />
 
 
 **2- Copiar y pegar archivos y carpetas.**
@@ -35,20 +35,20 @@ La acción de copiar y pegar consiste en que selecciones un archivo o carpeta y 
 Te explicamos  dos formas de realizar esta acción:
 
 **-Botón derecho del ratón:** vete al lugar de origen donde está colocada tu carpeta o archivo, colócate con el ratón encima de la carpeta o archivo, haces clic con el botón derecho del ratón, escoges la opción *Copiar*, después cierras o minimizas esa ventana.
-{manual:7-_como_manejo_y_organizo_mis_archivos_y_carpetas:boton_dercho_copiar.jpg|Copiar}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/7-_como_manejo_y_organizo_mis_archivos_y_carpetas/boton_dercho_copiar.jpg" alt="Copiar" title="Copiar" />
 
 A continuación, vete al lugar de destino donde quieres copiar esa carpeta o archivo, colócate con el ratón en un lugar vacío, haces clic con el botón derecho del ratón, y escoge la opción *Pegar*.
 Ahora ya tienes el mismo archivo o carpeta en dos lugares diferentes.
 
-{manual:7-_como_manejo_y_organizo_mis_archivos_y_carpetas:boton_derecho_pegar.jpg|Pegar}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/7-_como_manejo_y_organizo_mis_archivos_y_carpetas/boton_derecho_pegar.jpg" alt="Pegar" title="Pegar" />
 
 
 **-Menú *Editar*:** vas al lugar de origen donde está ubicada tu carpeta o archivo, te colocas con el ratón encima y haces un clic para que la carpeta o archivo aparezca resaltada en color negro, te diriges al menú *Editar* de la barra de menús, y haces clic en la opción *Copiar*, después cierras o minimizas esa ventana.
-{manual:7-_como_manejo_y_organizo_mis_archivos_y_carpetas:menu_editar_copiar.jpg|Copiar}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/7-_como_manejo_y_organizo_mis_archivos_y_carpetas/menu_editar_copiar.jpg" alt="Copiar" title="Copiar" />
 
 A continuación, te vas al lugar de destino donde quieres copiar esa carpeta o archivo, vuelves a dirigirte al menú *Editar* de la barra de menús, y haces clic en la opción *Pegar*.
 
-{manual:7-_como_manejo_y_organizo_mis_archivos_y_carpetas:menu_editar_pegar.jpg|Pegar}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/7-_como_manejo_y_organizo_mis_archivos_y_carpetas/menu_editar_pegar.jpg" alt="Pegar" title="Pegar" />
 
 
 **3- Cortar y pegar archivos y carpetas.**
@@ -65,5 +65,5 @@ Una vez que quieras prescindir de un archivo o carpeta porque ya no te hace falt
 
 Para ello, sólo tienes que colocarte con el ratón encima del archivo o carpeta que quieres eliminar, hacer clic con el botón derecho del ratón, y escoger la opción *Mover a la papelera*. Archivo o carpeta eliminado.
 
-{manual:7-_como_manejo_y_organizo_mis_archivos_y_carpetas:mover_a_la_papelera.jpg|Eliminar}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/7-_como_manejo_y_organizo_mis_archivos_y_carpetas/mover_a_la_papelera.jpg" alt="Eliminar" title="Eliminar" />
 

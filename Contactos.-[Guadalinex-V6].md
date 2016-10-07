@@ -6,11 +6,11 @@ Te aconsejamos que vayas añadiendo tus contactos cuanto antes para poder accede
 
 Para añadir un contacto, entra dentro de esta sección haciendo clic en el botón de *Contactos* del panel lateral de la izquierda de la ventana. Una vez dentro, colócate con el ratón en la barra de iconos y haz clic en **Nuevo→Contacto.**
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:nuevo_contacto_evolution.jpg|Nuevo contacto}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/nuevo_contacto_evolution.jpg" alt="Nuevo contacto" title="Nuevo contacto" />
 
 Te encontrarás una ventana con las siguientes pestañas que recopilan información sobre ese contacto:
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:editor_de_contactos.jpg|Datos del contacto}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/editor_de_contactos.jpg" alt="Datos del contacto" title="Datos del contacto" />
 
 Contacto: contiene datos sobre el nombre del contacto, correo electrónico, teléfono, y datos sobre mensajería instantánea si quieres incluir la información sobre este contacto en el Pidgin.
 
@@ -18,7 +18,7 @@ Te recomendamos que cuando estés añadiendo un contacto por primera vez tambié
 
 Como ves, el programa ya te da una serie de categorías ya creadas por defecto para que selecciones la que más te convenga, sólo tienes que marcar la casilla de verificación de la categoría elegida. Pero puede ocurrir que ninguna de esas categorías sea de tu gusto y quieras crear las tuyas propias. En ese caso, haces clic en el botón *Nuevo* y tecleas el nombre de tu propia categoría.
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:categoria_nueva.jpg|Nueva categoría}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/categoria_nueva.jpg" alt="Nueva categoría" title="Nueva categoría" />
 
 Para modificar una categoría creada por ti, marca la casilla de verificación de la misma, y haz clic en el botón *Editar* de esa misma ventana. Repite el mismo proceso si lo que necesitas es borrarla, pero haciendo clic esta vez en el botón *Borrar*.
 

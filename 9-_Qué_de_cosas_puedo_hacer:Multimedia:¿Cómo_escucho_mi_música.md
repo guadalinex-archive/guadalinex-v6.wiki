@@ -7,7 +7,7 @@ Desde Guadalinex te ofrecemos un reproductor de música llamado Rhythmbox, que t
 
 Para entrar al reproductor Rhythmbox, haz clic en el panel superior del escritorio en el menú **Aplicaciones→Sonido y vídeo→Reproductor de Música (Rhythmbox).**
 
-{manual:9-_que_de_cosas_puedo_hacer:multimedia:entrar_rhythmbox.jpg|Entrar a Rhythmbox}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/entrar_rhythmbox.jpg" alt="Entrar a Rhythmbox" title="Entrar a Rhythmbox" />
 
 
    * [Entorno de trabajo de Rhythmbox.](https://github.com/junta-de-andalucia/Guadalinex-V6/wiki/Entorno_de_trabajo_de_Rhythmbox.-%5BGuadalinex-V6%5D)

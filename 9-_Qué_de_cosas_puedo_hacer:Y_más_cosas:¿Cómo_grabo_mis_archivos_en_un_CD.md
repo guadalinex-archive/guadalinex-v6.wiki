@@ -5,11 +5,11 @@ El programa  que se utiliza en Guadalinex como grabador de CDs o DVDs se denomin
 
 Para acceder a nuestro grabador de CDs o DVDs  debes posicionarte con el ratón en el panel superior del escritorio y haces clic en el menú **Aplicaciones→Sonido y vídeo→Grabación de CD/DVD (Brasero)**.
 
-{manual:10-_que_de_cosas_puedo_hacer:y_mas_cosas:abrir_brasero.jpg|Entrar a Brasero}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/10-_que_de_cosas_puedo_hacer/y_mas_cosas/abrir_brasero.jpg" alt="Entrar a Brasero" title="Entrar a Brasero" />
 
 El programa te ofrece varias posibilidades de grabación, para que cada opción se ajuste a tus necesidades y puedas grabar en condiciones óptimas para cada caso. El manejo de estas posibilidades de grabación es muy parecido en cada uno de los casos, por lo que nos centraremos en explicarte las diferencias de grabación de los diferentes archivos.
 
-{manual:10-_que_de_cosas_puedo_hacer:y_mas_cosas:opciones_brasero.jpg|Opciones de Brasero}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/10-_que_de_cosas_puedo_hacer/y_mas_cosas/opciones_brasero.jpg" alt="Opciones de Brasero" title="Opciones de Brasero" />
 
 Antes de nada, queremos aclararte que en el entorno de nuestro grabador se le llama *Proyecto* a cada grabación que realizas en un CD o DVD.
 

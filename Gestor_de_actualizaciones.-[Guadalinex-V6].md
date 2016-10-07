@@ -5,7 +5,7 @@ Este programa te informa sobre las actualizaciones que hay disponibles en tu sis
 
 Cuando enciendes tu ordenador, si en ese momento hay actualizaciones disponibles, te aparece en la parte derecha del panel superior del escritorio un icono con forma de estrella y con una flecha blanca apuntando hacia abajo en su interior. 
 
-{manual:10-_como_anado_y_quito_programas:icono_notificaciones.jpg|Icono de notificaciones}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/10-_como_anado_y_quito_programas/icono_notificaciones.jpg" alt="Icono de notificaciones" title="Icono de notificaciones" />
 
 Este es un icono de notificaciones que no desaparecerá del panel hasta que hayas instalado las actualizaciones, a modo de recordatorio permanente. El sistema sólo te informa, eres tú el que tienes que decidir si instalas las actualizaciones y en que momento lo quieres hacer.
 
@@ -13,5 +13,5 @@ Cuando te decidas, haz clic en el icono de notificaciones y automáticamente se 
 
 Ya tienes abierta la ventana de actualizaciones, y podrás observar que te informa de que hay actualizaciones de software disponibles para tu equipo, y además te muestra un listado que especifica cuales son. Por defecto, vienen marcadas todas las casillas de verificación de las actualizaciones, si quieres instalar sólo algunas tendrás que ir marcando y desmarcando según lo que quieras hacer. Y para terminar, sólo tienes que hacer clic en el botón *Instalar actualizaciones*, que el sistema se pondrá a descargar toda la información disponible para actualizar.
 
-{manual:instalar_actualizaciones.jpg|Instalar actualizaciones}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/instalar_actualizaciones.jpg" alt="Instalar actualizaciones" title="Instalar actualizaciones" />
 

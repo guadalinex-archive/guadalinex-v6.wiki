@@ -7,7 +7,7 @@ El programa Orca permite a personas con deficiencias visuales o ceguera a maneja
 
 Para entrar a este programa debes hacer clic en el panel superior del escritorio en el menú **Aplicaciones→Accesibilidad→Lector de pantalla y magnificador (Orca).**
 
-{manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad:entrar_orca.jpg|Entrar a Orca}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/6-_todos_nuestros_usuarios_cuentan._accesibilidad/entrar_orca.jpg" alt="Entrar a Orca" title="Entrar a Orca" />
 
 Una vez que hayas accedido, lo primero que te aparece en pantalla es una ventana de terminal para configurar los datos básicos del programa:
 
@@ -17,11 +17,11 @@ Una vez que hayas accedido, lo primero que te aparece en pantalla es una ventana
 
 Y en el resto de apartados escoge las opciones que mejor te convengan.
 
-{manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad:terminal_orca.jpg|Configuración de Orca}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/6-_todos_nuestros_usuarios_cuentan._accesibilidad/terminal_orca.jpg" alt="Configuración de Orca" title="Configuración de Orca" />
 
 Cuando salgas del modo terminal y vuelvas a abrir el programa, ya te aparecerá la ventana principal de Orca.
 
-{manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad:ventana_orca.jpg|Ventana principal de Orca}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/6-_todos_nuestros_usuarios_cuentan._accesibilidad/ventana_orca.jpg" alt="Ventana principal de Orca" title="Ventana principal de Orca" />
 
 Las personas con deficiencias visuales o ceguera tienen problemas para leer textos, ver imágenes en la pantalla y realizar tareas que requieren coordinación entre las manos y los ojos, tales como mover el ratón.
 
@@ -31,7 +31,7 @@ Orca incorpora dos herramientas para ayudar en este tipo de deficiencias:
 
 Para poder activar el lector de pantalla y configurar sus opciones, tienes que hacer clic en el botón de *Preferencias* de la ventana principal de Orca, y escoger la pestaña *Voz*.
 
-{manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad:voz_orca.jpg|Voz}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/6-_todos_nuestros_usuarios_cuentan._accesibilidad/voz_orca.jpg" alt="Voz" title="Voz" />
 
 En primer lugar, marca la casilla de verificación de la opción *Activar voz*, y verás como entonces aparecen activas el resto de opciones.
 
@@ -60,21 +60,21 @@ En la última opción de esta ventana *Leer todo por:*, puedes escoger entre que
 
 Para configurar las opciones de braille, tienes que hacer clic en el botón *Preferencias* y entrar en la pestaña *Braille*.
 
-{manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad:braille.jpg|Braille}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/6-_todos_nuestros_usuarios_cuentan._accesibilidad/braille.jpg" alt="Braille" title="Braille" />
 
 En la ventana que se abre, debes marcar las casillas de verificación de las opciones *Activar soporte braille* y *Activar monitor braille*, y verás como aparece la pantalla de braille a la altura del panel superior del escritorio.
 
-{manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad:pantalla_braille.jpg|Pantalla Braille}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/6-_todos_nuestros_usuarios_cuentan._accesibilidad/pantalla_braille.jpg" alt="Pantalla Braille" title="Pantalla Braille" />
 
   * **Magnificador** : proporciona seguimiento automático de una lupa y magnificación a pantalla completa para ayudar a los usuarios con deficiencias visuales. Si lo usas serás capaz de controlar qué parte de la pantalla del equipo quieres agrandar y puedes mover el foco para ver diferentes áreas de la pantalla. 
 
 Para configurar el magnificador, tienes que hacer clic en el botón *Preferencias* y entrar en la pestaña *Magnificador*.
 
-{manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad:preferencias_magnificador.jpg|Magnificador}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/6-_todos_nuestros_usuarios_cuentan._accesibilidad/preferencias_magnificador.jpg" alt="Magnificador" title="Magnificador" />
 
 En primer lugar, marca la casilla de verificación *Activar magnificador*. A continuación, tu pantalla aparecerá en modo ampliado, y la elección del resto de opciones deberás hacerla ya en este formato.
 
-{manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad:magnificador.jpg|Magnificador}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/6-_todos_nuestros_usuarios_cuentan._accesibilidad/magnificador.jpg" alt="Magnificador" title="Magnificador" />
 
 Podrás modificar, por ejemplo: 
 

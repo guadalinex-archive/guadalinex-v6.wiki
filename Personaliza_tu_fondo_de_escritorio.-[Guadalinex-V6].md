@@ -5,11 +5,11 @@ Cuando instalas Guadalinex , el escritorio que se instala por defecto en tu orde
 
 Primero, posiciona el ratón en cualquier espacio vacío del escritorio y haz clic con el botón derecho del ratón. Como puedes observar, se abre un menú desplegable en el cual debes seleccionar la opción *Cambiar el fondo del escritorio*.
 
-{manual:4-_como_doy_un_paseo_por_el_escritorio:cambiar_fondo_escritorio.jpg|Cambiar fondo de escritorio}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/4-_como_doy_un_paseo_por_el_escritorio/cambiar_fondo_escritorio.jpg" alt="Cambiar fondo de escritorio" title="Cambiar fondo de escritorio" />
 
 En la ventana que se te abre
 
-{manual:4-_como_doy_un_paseo_por_el_escritorio:tapiz.jpg|Cambiar fondo de escritorio}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/4-_como_doy_un_paseo_por_el_escritorio/tapiz.jpg" alt="Cambiar fondo de escritorio" title="Cambiar fondo de escritorio" />
 
 te encuentras un apartado llamado *Tapiz*, donde puedes ver los fondos de escritorio que tiene ya creados el sistema, así como los que tú vayas añadiendo. Para escoger uno solo tienes que hacer clic encima y seleccionarlo. 
 

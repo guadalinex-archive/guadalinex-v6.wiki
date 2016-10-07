@@ -5,7 +5,7 @@ Se utiliza para grabar CD normal de música para que puedas escucharlo en tu ord
 
 Tienes que hacer clic en el recuadro *Proyecto de sonido* de la primera ventana que te abre Brasero,pero si ya tienes el programa abierto tienes que hacer clic en la barra de menús en el menú **Proyecto→Proyecto Nuevo→Proyecto de sonido nuevo.** 
 
-{manual:10-_que_de_cosas_puedo_hacer:y_mas_cosas:abrir_proyecto_sonido.jpg|Abrir un proyecto de sonido}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/10-_que_de_cosas_puedo_hacer/y_mas_cosas/abrir_proyecto_sonido.jpg" alt="Abrir un proyecto de sonido" title="Abrir un proyecto de sonido" />
 
 A continuación, el programa te muestra una ventana con una serie de instrucciones sobre como añadir archivos al proyecto de grabación, y como poder quitar esos archivos del proyecto si nos hemos equivocado o hemos cambiado de opinión. Como puedes observar, son varias las opciones para añadir archivos, pero nosotros vamos a utilizar la opción de arrastre porque consideramos que es de las más sencillas de realizar, aunque te aconsejamos que leas todas las opciones y tú mismo escojas la que consideres más fácil para ti.
 
@@ -13,15 +13,15 @@ Vamos a comenzar a añadir los archivos de música que queremos grabar en el CD 
 
 Se te abre la ventana de *Seleccionar archivos*, que te ofrece todos los sitios del disco duro donde tienes guardados tus archivos, para que selecciones los archivos de sonido que quieres grabar. Una vez que tengas los archivos seleccionados en otro color, haces clic encima de ellos y sin soltar el ratón los arrastras a la ventana que hay debajo que es la del grabador, y cuando los tengas colocados en esa ventana sueltas el ratón.
 
-{manual:10-_que_de_cosas_puedo_hacer:y_mas_cosas:seleccionar_canciones.jpg|Selección de canciones}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/10-_que_de_cosas_puedo_hacer/y_mas_cosas/seleccionar_canciones.jpg" alt="Selección de canciones" title="Selección de canciones" />
 
 Si has terminado de añadir archivos de sonido, puedes cerrar la ventana de *Seleccionar archivos*, y podrás observar como se han añadido a modo de lista los títulos de las canciones seleccionadas, el nombre del artista, y la duración en minutos. También aparece en la parte inferior de la ventana un apartado que te permite escuchar las canciones antes de grabarlas, para que puedas comprobar si tu selección de canciones ha sido la correcta, y una indicación sobre la duración total de los archivos de música que has incluido.
 
-{manual:10-_que_de_cosas_puedo_hacer:y_mas_cosas:anadir_canciones.jpg|Añadir canciones}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/10-_que_de_cosas_puedo_hacer/y_mas_cosas/anadir_canciones.jpg" alt="Añadir canciones" title="Añadir canciones" />
 
 Y seguimos avanzando por la barra de herramientas para explicarte los demás botones que te encuentras en el camino.
 
-{manual:10-_que_de_cosas_puedo_hacer:y_mas_cosas:barra_herramientas_brasero.jpg|Barra de herramientas de Brasero}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/10-_que_de_cosas_puedo_hacer/y_mas_cosas/barra_herramientas_brasero.jpg" alt="Barra de herramientas de Brasero" title="Barra de herramientas de Brasero" />
 
   *  Botón  de *Quitar*: en el caso de que al final decidas que no quieres incluir alguna canción, puedes quitarla del proyecto, sólo tienes que seleccionar las canciones que quieres eliminar de la lista y haces clic en el botón *Quitar*.
 
@@ -37,11 +37,11 @@ Una vez que has añadido las canciones que quieres grabar y le has seleccionado 
 
 A continuación se abre una ventana donde debes especificar el disco que vas a utilizar para la grabación, 
 
-{manual:10-_que_de_cosas_puedo_hacer:y_mas_cosas:opciones_grabacion.jpg|Opciones de grabación}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/10-_que_de_cosas_puedo_hacer/y_mas_cosas/opciones_grabacion.jpg" alt="Opciones de grabación" title="Opciones de grabación" />
 
 y hacer clic en el botón *Propiedades* para seleccionar, si quieres, la velocidad de grabación, y te aconsejamos que marques la casilla de verificación *Dejar el disco abierto*, que te permite, si el CD no está lleno del todo, volver a añadirle más canciones en una próxima sesión de grabación; marcar la casilla para reducir el riesgo de fallos, y la de *Expulsar después de grabar*, para que el ordenador abra el cajetín donde está el disco para que no olvides sacarlo.
 
-{manual:10-_que_de_cosas_puedo_hacer:y_mas_cosas:propiedades_grabacion.jpg|Propiedades de grabación}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/10-_que_de_cosas_puedo_hacer/y_mas_cosas/propiedades_grabacion.jpg" alt="Propiedades de grabación" title="Propiedades de grabación" />
 
 
 

@@ -3,7 +3,7 @@
 
 Espacio ubicado debajo de la barra de menús. Contiene botones que representan aquellas tareas que más se utilizan en el entorno de una página web. Estos botones se resumen en:
 
-{manual:barra_herramientas_firefox.jpg|Barra de herramientas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/barra_herramientas_firefox.jpg" alt="Barra de herramientas" title="Barra de herramientas" />
 
    * Botón con flecha a la izquierda:  para acceder a la página anterior.
    * Botón con flecha a la derecha:  para acceder a la página siguiente.

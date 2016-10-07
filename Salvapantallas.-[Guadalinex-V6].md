@@ -5,7 +5,7 @@ Antes de nada, aclararte que un salvapantallas es una imagen que aparece en tu p
 
 Para modificar las opciones de uso de tu salvapantallas tienes que acceder al panel superior del escritorio y hacer clic en el menú **Sistema→Preferencias→Salvapantallas**.
 
-{manual:salvapantallas.jpg|Salvapantallas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/salvapantallas.jpg" alt="Salvapantallas" title="Salvapantallas" />
 
 En esa ventana puedes cambiar el *Tema del salvapantallas*, es decir, que te permite elegir la imagen que tú quieres que aparezca como salvapantallas en tu ordenador. También te permite la posibilidad de que el salvapantallas sea una *Pantalla en negro*, o que el sistema utilice un *Modo aleatorio* de salvapantallas, es decir, que vaya cambiando las imágenes de salvapantallas de forma automática. Y además, si haces clic en la pestaña de *Vista previa* podrás comprobar en pantalla completa cómo queda el salvapantallas que has elegido.
 

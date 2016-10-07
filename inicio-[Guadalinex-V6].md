@@ -1,7 +1,7 @@
 
  Documentación de Desarrollo de Guadalinex V6 
 ===
-{ andatuz_buho.gif?200|Buho}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/andatuz_buho.gif" width="200" alt="Buho" title="Buho" />
 Este es el sitio donde hemos desarrollado **Guadalinex V6**  (CODENAME: BUHO)
 
 Para descargar esta versión, dirígete a la [página principal de Guadalinex] (http:www.guadalinex.org/noticias/noticias/lanzamiento-de-guadalinex-v-6-la-definitiva)

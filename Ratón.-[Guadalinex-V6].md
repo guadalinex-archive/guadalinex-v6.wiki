@@ -5,11 +5,11 @@ Al igual que muchos otros elementos del sistema tú también puedes modificar la
 
 Para acceder a estas opciones debes colocarte con el ratón en el panel superior del escritorio y entrar en el menú **Sistema→Preferencias→Ratón**.
 
-{manual:abrir_raton.jpg|Opciones del ratón}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/abrir_raton.jpg" alt="Opciones del ratón" title="Opciones del ratón" />
 
 Ahora podrás ver una ventana de preferencias del ratón que contiene dos pestañas, *General* y *Accesibilidad*:
 
-{manual:preferencias_raton.jpg|Opciones de ratón}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/preferencias_raton.jpg" alt="Opciones de ratón" title="Opciones de ratón" />
 
 Pestaña *General*, con las siguientes opciones que puedes cambiar:
 

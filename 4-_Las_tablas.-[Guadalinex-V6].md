@@ -31,7 +31,7 @@ Luego encontrarás dos recuadros, uno de *Campos disponibles* y otro de *Campos 
 
 Cuando hayas terminado de seleccionar todos los campos necesarios tienes que hacer clic en la pestaña de *Siguiente*, en la parte inferior de la ventana.
 
-{manual:asistente_tabla1.jpg|Asistente para tablas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/asistente_tabla1.jpg" alt="Asistente para tablas" title="Asistente para tablas" />
 
 
 2ª ventana: Establecer tipos y formatos.
@@ -45,7 +45,7 @@ Este apartado recoge información específica sobre cada uno de los campos que h
 
 Haz clic en la pestaña *Siguiente*.
 
-{manual:asistente_tabla2.jpg|Asistente para tablas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/asistente_tabla2.jpg" alt="Asistente para tablas" title="Asistente para tablas" />
 
 3ª ventana: Establecer clave principal.
 
@@ -57,7 +57,7 @@ Lo más fácil es que elijas en esta ventana del asistente la opción *Agregar u
 
 Haz clic en la pestaña *Siguiente*.
 
-{manual:asistente_tabla3.jpg|Asistente para tablas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/asistente_tabla3.jpg" alt="Asistente para tablas" title="Asistente para tablas" />
 
 
 4º ventana: Crear tabla. 
@@ -66,30 +66,30 @@ Tienes que darle un nombre a tu tabla, te aconsejamos que sea representativo de 
 
 También tienes la posibilidad de elegir lo que quieres hacer a continuación: Insertar datos inmediatamente, modificar el diseño de la tabla, o crear un formulario basado en la tabla.
 
-{manual:asistente_tabla4.jpg|Asistente para tablas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/asistente_tabla4.jpg" alt="Asistente para tablas" title="Asistente para tablas" />
 
 
 
 *2- Añadir registros.**
 Para añadir registros haz doble clic encima de la tabla, te aparecerán las columnas con los campos, y las filas para que vayas introduciendo datos.
 
-{manual:insertar_registros_tabla.jpg|Añadir registros a la tabla}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/insertar_registros_tabla.jpg" alt="Añadir registros a la tabla" title="Añadir registros a la tabla" />
 
 
 *3- Relaciones entre tablas.**
 Para establecer relaciones entre los atributos de dos o más tablas, accede en la barra de menús a **Herramientas→Relaciones**.
 
-{manual:abrir_relaciones.jpg|Relaciones entre tablas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/abrir_relaciones.jpg" alt="Relaciones entre tablas" title="Relaciones entre tablas" />
 
 
 Ve haciendo clic en aquellas tablas que quieras relacionar y luego haz clic en la pestaña *Añadir*.
 
-{manual:agregar_tabla_relaciones.jpg|Relaciones entre tablas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/agregar_tabla_relaciones.jpg" alt="Relaciones entre tablas" title="Relaciones entre tablas" />
 
 
 Una vez que tengas las tablas añadidas y visualices todos los campos tienes que posicionarte con el ratón en el campo de la primera tabla que quieras relacionar, hacer clic y sin soltar el ratón arrastrar hasta el campo de la segunda tabla con el que quieras relacionarlo, y entonces soltar el ratón. Verás que se ha quedado dibujada una linea recta negra de unión entre los dos campos, y que además informa del tipo de relación que se ha establecido.
 
-{manual:relacion_de_1_a_1.jpg|Relaciones entre tablas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/relacion_de_1_a_1.jpg" alt="Relaciones entre tablas" title="Relaciones entre tablas" />
 
 recuerda:
 

@@ -4,5 +4,5 @@ La ventana de reproducción de tu película te ofrece la imagen a tamaño un poc
 
 Como puedes observar, ahora ves la imagen a tamaño completo de la pantalla, pero ha desaparecido la ventana principal del VLC. No te preocupes, para acceder a las principales opciones de la reproducción, haz clic con el botón derecho del ratón y obtendrás un menú desplegable con opciones del tipo, pausa, parar la reproducción, previo, siguiente, opciones de audio, opciones de vídeo, interfaz, abrir y salir del programa. Para salir del modo de pantalla completa sólo debes pulsar la tecla *Escape*.
 
-{manual:9-_que_de_cosas_puedo_hacer:multimedia:pantalla_completa.jpg|Pantalla completa}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/pantalla_completa.jpg" alt="Pantalla completa" title="Pantalla completa" />
 

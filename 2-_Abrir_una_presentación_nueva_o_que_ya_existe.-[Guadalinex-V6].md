@@ -7,4 +7,4 @@ Si no tienes mucha experiencia en esto de crear diapositivas te recomendamos que
 
 Si lo que quieres es abrir una presentación que ya existe, en la primera pantalla del asistente puedes picar la opción *Abrir una presentación existente*, y ya sabes, te aparecerán los diferentes sitios del disco duro del ordenador para que busques la presentación que quieras abrir allí donde la tengas guardada.
 
-{manual:asistente_presentacion.jpg|Asistente de presentación}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/asistente_presentacion.jpg" alt="Asistente de presentación" title="Asistente de presentación" />

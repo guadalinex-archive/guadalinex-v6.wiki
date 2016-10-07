@@ -7,7 +7,7 @@ Puede que en algún momento necesites añadir filas, columnas o celdas a tu tabl
 
 Tienes que acceder al menú *Insertar* de la barra de menús y elegir la opción *Celdas*
 
-{manual:insertar_celdas1.jpg|Insertar celdas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/insertar_celdas1.jpg" alt="Insertar celdas" title="Insertar celdas" />
 
 y se abrirá una ventana con las siguientes opciones:
 
@@ -19,7 +19,7 @@ y se abrirá una ventana con las siguientes opciones:
 
  Insertar columnas completas: incorpora una columna a la izquierda de la celda o celdas que tienes seleccionadas.
 
-{manual:ventana_celdas.jpg|Insertar celdas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/ventana_celdas.jpg" alt="Insertar celdas" title="Insertar celdas" />
 
 
   *  Mover celdas.
@@ -46,12 +46,12 @@ Te enseñamos varias formas de hacerlo, para que elijas la que te resulte más f
 
  Selecciona en color gris las filas, columnas o celdas que quieres eliminar, accede al menú *Editar* de la barra de menús, y haz clic en la opción *Eliminar contenidos* o *Eliminar celdas*.
 
-{manual:eliminar_celdas1.jpg|Eliminar celdas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/eliminar_celdas1.jpg" alt="Eliminar celdas" title="Eliminar celdas" />
 
 
  Selecciona las filas, columnas o celdas que quieres suprimir, haz clic con el botón derecho del ratón encima de la parte gris seleccionada, y escoge la opción *Eliminar*.
 
-{manual:eliminar_celdas2.jpg|Eliminar celdas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/eliminar_celdas2.jpg" alt="Eliminar celdas" title="Eliminar celdas" />
 
 
  Selecciona las filas, columnas o celdas que vas a borrar y pulsa la tecla suprimir.

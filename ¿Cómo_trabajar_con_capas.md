@@ -7,13 +7,13 @@ Para que comprendas bien el concepto de capas, imagínate un montón de fotograf
 **-Crear capa nueva.**
 Para empezar a experimentar con las capas debes saber como se añaden. Haz clic en la barra de menús en el menú **Capa→Capa nueva.** 
 
-{manual:9-_que_de_cosas_puedo_hacer:graficos:entrar_capa_nueva.jpg|Nueva capa}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/graficos/entrar_capa_nueva.jpg" alt="Nueva capa" title="Nueva capa" />
 
 A continuación debes especificar las propiedades que va a tener tu capa nueva, del tipo,nombre, anchura, altura y tipo de relleno de la capa. 
 
-{manual:9-_que_de_cosas_puedo_hacer:graficos:propiedades_capa_nueva.jpg|Nueva capa}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/graficos/propiedades_capa_nueva.jpg" alt="Nueva capa" title="Nueva capa" />
 
 Para borrar una capa, haz clic en la barra de menús en el menú **Capa→Borrar**, pero ten en cuenta que con esta opción eliminas la última capa que has añadido.
 
-{manual:9-_que_de_cosas_puedo_hacer:graficos:borrar_capa.jpg|Borrar capa}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/graficos/borrar_capa.jpg" alt="Borrar capa" title="Borrar capa" />
 

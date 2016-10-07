@@ -15,7 +15,7 @@ Sin duda, es un gestor de correo muy completo y extenso que necesitaría un manu
 
 Pues bien, para entrar al gestor de correo Evolution, colócate con el ratón en el panel superior del escritorio, y haz clic en el menú **Aplicaciones→Internet→Correo electrónico (Evolution).**
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:entrar_evolution.jpg|Entrar a Evolution}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/entrar_evolution.jpg" alt="Entrar a Evolution" title="Entrar a Evolution" />
 
 Aunque también puedes acceder al programa a través de un lanzador que abre Evolution y que Guadalinex incluye por defecto en el panel superior del escritorio, junto al lanzador del navegador web Firefox.
 

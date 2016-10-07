@@ -7,7 +7,7 @@ Una vez que conectas la cámara al equipo, tienes la posibilidad en ese momento 
 
    * Carpeta: si escoges esta opción, se abre la ventana de tu administrador de archivos para que busques las fotos en la parte del ordenador donde las tengas guardadas.
 
-{manual:9-_que_de_cosas_puedo_hacer:graficos:importar_foto_carpeta.jpg|Importar fotos desde carpeta}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/graficos/importar_foto_carpeta.jpg" alt="Importar fotos desde carpeta" title="Importar fotos desde carpeta" />
 
 Una vez seleccionadas las fotos o imágenes, aparecen cargadas automáticamente en una ventana independiente, y tienes que hacer clic en el botón *Importar* para que  se añadan definitivamente a la ventana principal de F-Spot.
 
@@ -17,5 +17,5 @@ Un aspecto que debes tener muy en cuenta al importar al programa fotos que tenga
 
 En el caso de que quieras borrar alguna de las fotos que has descargado, debes seleccionar con un clic aquellas que quieras eliminar, colocarte encima de ellas, volver a hacer clic pero esta vez con el botón derecho, y escoger la opción *Quitar del catálogo*.
 
-{manual:9-_que_de_cosas_puedo_hacer:graficos:borrar_foto.jpg|Borrar foto}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/graficos/borrar_foto.jpg" alt="Borrar foto" title="Borrar foto" />
 

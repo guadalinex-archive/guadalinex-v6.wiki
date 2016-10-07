@@ -6,8 +6,8 @@ Esta herramienta te permite tener un teclado en pantalla y seleccionar teclas us
 
 Para entrar al teclado en pantalla onBoard, tienes que hacer clic en el panel superior del escritorio en el menú **Aplicaciones→Accesibilidad→Teclado en pantalla (onBoard).**
 
-{manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad:entrar_onboard.jpg|Entrar a onBoard}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/6-_todos_nuestros_usuarios_cuentan._accesibilidad/entrar_onboard.jpg" alt="Entrar a onBoard" title="Entrar a onBoard" />
 
 A continuación, te aparecerá el teclado en la pantalla, y sólo tienes que abrir el procesador de texto y empezar a escribir haciendo clic con el ratón en cada tecla.
 
-{manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad:teclado_en_pantalla.jpg|Teclado en pantalla}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/6-_todos_nuestros_usuarios_cuentan._accesibilidad/teclado_en_pantalla.jpg" alt="Teclado en pantalla" title="Teclado en pantalla" />

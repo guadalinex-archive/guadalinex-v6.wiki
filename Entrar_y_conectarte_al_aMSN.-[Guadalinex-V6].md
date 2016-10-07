@@ -9,8 +9,8 @@ Lo primero que se abre es la ventana de conexión a tu aMSN, donde debes teclear
 
 Y por último, haces clic en el botón *Iniciar sesión* para conectarte.
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:conectar_con_amsn.jpg|Conectarte en aMSN}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/conectar_con_amsn.jpg" alt="Conectarte en aMSN" title="Conectarte en aMSN" />
 
 La primera ventana del aMSN te ofrece información sobre tu nombre y el estado en el que te encuentras al conectarte, el número de mensajes nuevos que tienes en la bandeja de entrada de tu correo Hotmail, ya que desde el aMSN también puedes acceder a tu cuenta de correo, y un listado de las personas con las que puedes hablar, que aparecerán divididas en *Conectados* y *Desconectados*, evidentemente, sólo podrás establecer una conversación con aquellas personas que están conectadas
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:ventana_principal_amsn.jpg|Ventana principal de aMSN}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/ventana_principal_amsn.jpg" alt="Ventana principal de aMSN" title="Ventana principal de aMSN" />

@@ -5,7 +5,7 @@ En nuestra base de datos, las consultas constituyen un elemento muy importante y
 
 El apartado de las consultas también cuenta con un asistente que te facilita las búsquedas. Para utilizarlo, puedes hacer clic en el cuadro llamado *Base de datos* en el botón de *Consultas*, y selecciona la opción *Usar el asistente para crear consulta*.
 
-{manual:abrir_consultas.jpg|Asistente para consultas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/abrir_consultas.jpg" alt="Asistente para consultas" title="Asistente para consultas" />
 
 Este asistente de las consultas te guía a través de 8 pasos o ventanas, y según las opciones que vayas escogiendo puede que no utilices los 8 pasos, que algunos no te aparezcan activos.
 
@@ -13,14 +13,14 @@ Este asistente de las consultas te guía a través de 8 pasos o ventanas, y seg�
 
 Tienes que seleccionar los campos de aquellas tablas sobre los que te interese realizar una consulta. La forma de seleccionarlos es igual a como te enseñamos en las tablas, haciendo doble clic sobre el campo en cuestión, y de esta manera, el campo pasa del cuadro de los *Campos disponibles*, al cuadro de los *Campos de la consulta*.
 
-{manual:asistente_consultas1.jpg|Asistente para consultas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/asistente_consultas1.jpg" alt="Asistente para consultas" title="Asistente para consultas" />
 
 
 2ª ventana: Orden de clasificación.
 
 Hace referencia al orden en el que quieres que aparezcan los campos en los resultados de la consulta. Los puedes ordenar también de manera ascendente o descendente.
 
-{manual:asistente_consultas2.jpg|Asistente para consultas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/asistente_consultas2.jpg" alt="Asistente para consultas" title="Asistente para consultas" />
 
 
 3ª ventana: Condiciones de búsqueda.
@@ -34,7 +34,7 @@ Tienes que especificar en esta ventana el campo elegido, la condición y el valo
  
 Traducido a un lenguaje en el que nos entendamos todos, esto quiere decir, que el programa va a realizar una búsqueda para ofrecerte como resultado todos aquellos registros en los que el nombre del empleado sea Manuel, es decir, va a recopilar a todos los empleados que se llamen Manuel en esa empresa.
 
-{manual:asistente_consultas3.jpg|Asistente para consultas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/asistente_consultas3.jpg" alt="Asistente para consultas" title="Asistente para consultas" />
 
 
 4ª ventana: Detalle o resumen.
@@ -45,7 +45,7 @@ Hace referencia al modo en el que prefieres obtener los resultados, que puede se
 
    * Consulta resumida: muestra sólo los resultados de las funciones que nosotros hayamos agregado, por ejemplo, que te muestre sólo la suma de los resultados, el promedio, el máximo, o el mínimo.
 
-{manual:asistente_consultas4.jpg|Asistente para consultas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/asistente_consultas4.jpg" alt="Asistente para consultas" title="Asistente para consultas" />
 
 
 5ª y 6ª ventana: Agrupación y condiciones de agrupación.
@@ -56,12 +56,12 @@ En el caso de que en el paso anterior utilizaras la opción de consulta resumida
 
 En esta ventana puedes ponerle otro nombre más corto o diferente a los campos de las tablas sobre las que has realizado la consulta.
 
-{manual:asistente_consultas7.jpg|Asistente para consultas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/asistente_consultas7.jpg" alt="Asistente para consultas" title="Asistente para consultas" />
 
 
 8ª ventana: Información general.
 
 Resumen de todas las opciones que hemos elegido en nuestra consulta, y también debes escribir el nombre que quieres darle a esa consulta para diferenciarla de las demás que realices.
 
-{manual:asistente_consultas8.jpg|Asistente para consultas}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/asistente_consultas8.jpg" alt="Asistente para consultas" title="Asistente para consultas" />
 

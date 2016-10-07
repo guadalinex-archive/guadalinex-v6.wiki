@@ -3,7 +3,7 @@
 
 Para acceder al apartado de accesibilidad del ratón, tienes que colocarte en el panel superior del escritorio y hacer clic en el menú  **Sistema→Preferencias→Ratón→Accesibilidad.**
 
-{manual:accesibilidad_raton.jpg|Accesibilidad ratón}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/accesibilidad_raton.jpg" alt="Accesibilidad ratón" title="Accesibilidad ratón" />
 
 Podrás activar y desactivar opciones del tipo:
 

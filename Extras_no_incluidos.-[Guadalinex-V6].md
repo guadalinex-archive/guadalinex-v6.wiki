@@ -5,7 +5,7 @@ A veces, hay programas que nos gusta incluirte en tu Guadalinex porque se usan c
 
 Para encontrar dichos programas, colócate con el ratón en el panel superior del escritorio y entra en el menú **Aplicaciones→Extras no incluidos.**
 
-{manual:entrar_extras.jpg|Extras no incluidos}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/entrar_extras.jpg" alt="Extras no incluidos" title="Extras no incluidos" />
 
 Como puedes observar en la página que se te abre, se incluyen tres programas adicionales que no usan software libre:
 
@@ -15,7 +15,7 @@ Como puedes observar en la página que se te abre, se incluyen tres programas ad
 
   *  Plugin Flash para Firefox : tienes que instalarlo para poder visualizar la mayoría de  animaciones  y vídeos que aparecen en Internet.
 
-{manual:10-_como_anado_y_quito_programas:extras_no_incluidos.jpg|Extras no incluidos}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/10-_como_anado_y_quito_programas/extras_no_incluidos.jpg" alt="Extras no incluidos" title="Extras no incluidos" />
 
 Te aconsejamos que instales estos tres extras que te proponemos para que no tengas problemas en el futuro con determinados tipos de archivos.
 

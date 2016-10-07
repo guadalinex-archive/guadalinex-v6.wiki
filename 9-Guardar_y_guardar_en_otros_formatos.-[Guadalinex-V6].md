@@ -5,13 +5,13 @@ Ya has escrito tu documento, le has dado formato como te hemos enseñado, cambia
 
 En nuestro procesador de textos puedes hacerlo accediendo al menú *Archivo* de la barra de menús y eligiendo la opción *Guardar*. 
 
-{manual:guardar_texto.jpg|Guardar documento}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/guardar_texto.jpg" alt="Guardar documento" title="Guardar documento" />
 
 Automáticamente se abre una ventana en la que debes especificar el nombre que quieres darle al archivo y la carpeta en la que lo quieres guardar. El programa te lo guarda por defecto en tu carpeta personal, esa que tiene tu nombre, pero puedes cambiar esta opción y guardar tu documento en la parte del disco duro que prefieras.
 
 Otra manera más directa y rápida de guardar todo tu trabajo es accediendo a la barra de herramientas y haciendo clic en el tercer botón, ese que tiene un dibujo en forma de disquete, de esta forma, es lo mismo que si escogieras la opción *Guardar* del menú *Archivo*.
 
-{manual:icono_guardar.jpg|Guardar documento}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/icono_guardar.jpg" alt="Guardar documento" title="Guardar documento" />
 
 Guadalinex te ofrece la gran ventaja de guardar tu documento con otra extensión, ¿que quiere decir esto?, pues que todos tus trabajos en nuestro procesador de textos se guardarán con el nombre del documento y una terminación por defecto que indica el tipo de archivo que es.
 
@@ -21,7 +21,7 @@ Por ejemplo, imagínate que has escrito un informe para tu trabajo y lo has guar
 
 No olvides, que también puedes utilizar la opción de guardar el documento en PDF, que no es más que un formato universal que leen todos los sistemas operativos, pero ten en cuenta que este formato no te permite modificar el documento, sólo leerlo. Para hacer esto, tienes que acceder a la barra de herramientas y picar el botón en el que pone *PDF*.
 
-{manual:pdf.jpg|Guardar en PDF}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/pdf.jpg" alt="Guardar en PDF" title="Guardar en PDF" />
 
 
  Recuerda que Windows no lee el formato de texto de Guadalinex con extensión .odt, y por eso tendrás que guardar el documento en formato con  extensión .doc.

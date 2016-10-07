@@ -18,11 +18,11 @@ Pero si crees que tus paneles podrían contener más funciones y que necesitas m
 
 Puedes añadir a los paneles iconos nuevos que recojan otro tipo de tareas que ya están contenidas en algún menú pero que tu deseas tenerlas más a mano en un panel, como por ejemplo, bloquear la pantalla, buscar en el diccionario, añadir una barra de menús personalizada a tu gusto, etc...  Para hacer todo esto tienes que hacer clic con el botón derecho del ratón encima del panel al que le quieras añadir un elemento, y luego elegir la opción *Añadir al panel*.
 
-{manual:anadir_lanzador.jpg|Añadir al panel}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/anadir_lanzador.jpg" alt="Añadir al panel" title="Añadir al panel" />
 
 Como puedes comprobar en la ventana que se abre aparece una lista de las tareas o miniaplicaciones que puedes añadir, debes seleccionar una y luego haces clic en el botón *Añadir*. Mira en tu panel y verás como se ha añadido el icono automáticamente, y ya puedes ejecutar esa función directamente desde el panel sin tener que buscarla en ningún menú.
 
-{manual:anadir_icono_panel.jpg|Añadir al panel}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/anadir_icono_panel.jpg" alt="Añadir al panel" title="Añadir al panel" />
 
 También puedes cambiar el aspecto visual o la apariencia del panel, si haces clic con el botón derecho del ratón en el panel y eliges la opción *Propiedades* verás que la ventana que se despliega cuenta con dos pestañas:
 
@@ -30,21 +30,21 @@ General:
   *  Orientación: para colocar el panel en el lugar del escritorio que prefieras, tanto arriba, abajo, a la derecha o a la izquierda.
   *  Tamaño: puedes hacer que tu panel sea más ancho o más estrecho.
 
-{manual:general_panel.jpg|Propiedades del panel}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/general_panel.jpg" alt="Propiedades del panel" title="Propiedades del panel" />
 
 Fondo: se refiere al color que deseas que tenga tu panel.
   *  Ninguno: no le añades ningún color y el sistema ya le dará automáticamente uno por defecto.
   *  Color sólido: tú mismo le das al panel el color que prefieras haciendo clic encima del recuadro del color y escogiendo entre la gama de colores que se te ofrecen en la ventana que se abre.
   *  Imagen de fondo: prefieres poner una imagen en el panel en vez de un color determinado, para ello te saldrá la ventana de los lugares del ordenador donde sueles guardar tus archivos y carpetas, sólo tienes que buscar la imagen y cargarla.
 
-{manual:fondo_panel.jpg|Propiedades del panel}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/fondo_panel.jpg" alt="Propiedades del panel" title="Propiedades del panel" />
 
 Si decides borrar un panel entero no olvides que cuando lo borres desaparecerá el panel y todos los elementos y tareas que contiene, para ello haces clic con el botón derecho del ratón encima del panel que quieres eliminar y escoges la opción *Borrar este panel*.
 
-{manual:borrar_panel.jpg|Borrar panel}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/borrar_panel.jpg" alt="Borrar panel" title="Borrar panel" />
 
 Si por el contrario lo que quieres es crear un panel nuevo en tu escritorio vuelves a hacer clic con el botón derecho de tu ratón encima de cualquiera de los paneles y seleccionas la opción *Panel nuevo*. 
 
-{manual:panel_nuevo.jpg|Nuevo panel}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/panel_nuevo.jpg" alt="Nuevo panel" title="Nuevo panel" />
 
 Puede que el nuevo panel te aparezca en un lateral del escritorio, para cambiarlo de sitio, ya sabes, haz clic con el botón derecho del ratón, escoge la opción *Propiedades*, y en la pestaña *General* cambia la *Orientación* del nuevo panel.

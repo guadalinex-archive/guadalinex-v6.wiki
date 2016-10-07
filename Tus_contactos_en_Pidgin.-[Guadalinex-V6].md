@@ -7,11 +7,11 @@ Para que puedas comenzar a chatear con los tuyos, lo primero que debes hacer es 
 
 Así que vamos a comenzar a añadir contactos. En la ventana *Lista de amigos*, haces clic en el menú **Amigos→Añadir un amigo** de la barra de menús.
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:anadir_amigo.jpg|Añadir un amigo}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/anadir_amigo.jpg" alt="Añadir un amigo" title="Añadir un amigo" />
 
 En la ventana que se abre debes rellenar los campos:
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:opciones_anadir_amigo.jpg|Añadir un amigo}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/opciones_anadir_amigo.jpg" alt="Añadir un amigo" title="Añadir un amigo" />
 
   *  Nombre de usuario del amigo: tienes que introducir el nombre de usuario de la cuenta de correo de tu amigo, es decir, si la dirección de correo electrónico de tu conocido es polonortev6@gmail.com, su nombre de usuario será polonortev6.
 
@@ -27,11 +27,11 @@ Haz clic en el botón *Añadir* y ya tienes añadido a tu amigo, así de fácil,
 
 Para eliminar un contacto de la lista de tus amigos, debes posicionarte encima de ese contacto, haces clic con el botón derecho del ratón, y escoges la opción *Eliminar* del menú desplegable. 
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:eliminar_contacto_pidgin.jpg|Eliminar un contacto}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/eliminar_contacto_pidgin.jpg" alt="Eliminar un contacto" title="Eliminar un contacto" />
 
 Aunque con esta opción sólo eliminas a ese contacto de la ventana de la lista de amigos, pero esa persona como te mantiene añadido puede volver a ponerse en contacto contigo en cualquier momento. Si lo que quieres es evitar cualquier conversación con ese contacto, es mejor que selecciones la opción *Bloquear* de ese mismo menú desplegable.
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:bloquear_contacto_pidgin.jpg|Bloquear un contacto}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/bloquear_contacto_pidgin.jpg" alt="Bloquear un contacto" title="Bloquear un contacto" />
 
 
 
@@ -45,5 +45,5 @@ Puedes ordenar tus contactos de formas diferentes dentro de la ventana *Lista de
 
 Puedes repasar todas las conversaciones que hayas tenido con un usuario en concreto si haces clic en el menú **Amigos→Ver registro del usuario**. A continuación, debes introducir la cuenta de correo electrónico de esa persona en concreto, después de hacer clic en el botón *Aceptar* te muestra automáticamente un historial de conversaciones mantenidas con esa persona y la fecha en la que se realizaron.
 
-{manual:9-_que_de_cosas_puedo_hacer:internet:registro_de_usuario.jpg|Conversaciones}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/registro_de_usuario.jpg" alt="Conversaciones" title="Conversaciones" />
 

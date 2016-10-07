@@ -10,7 +10,7 @@ Este sistema se describirá más en profundidad en [la sección dedicada a ello.
 Por lo demás el *workflow* de generación es bastante parecido al de [Guadalinex V5](http:forja.guadalinex.org/webs/guadalinexv5/doku.php?id=sistema_de_generacion), solo por el hecho de que para V6, hemos usado bazaar como CVS y launchpad como forja principal de desarrollo, por lo tanto se ha añadido un paso.
 Un diagrama de cómo se genera actualmente:
 
-{:gv6gensys.png}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media//gv6gensys.png" />
 
 Por otro lado, para la construcción de paquetes, en vez de usar (los "pkgbuilders" lo usan) debuild a secas, se ha usado [pbuilder+cowdancer](http:forja.guadalinex.org/webs/guadalinexv6/doku.php?id=receta_cowdancer), que construirá los paquetes en un entorno "pristine", resolviendo las dependencias según las que el empaquetado Debian dice, con lo que si falla sabremos que algo no está bien, a diferencia de si lo hacemos en un sistema que puede que tuviera a priori alguna de las dependencias resueltas.
 Para cambiar este comportamiento, se ha modificado el [buildbot usado para Gv5](http:forja.guadalinex.org/webs/guadalinexv5/doku.php?id=sistema_de_generacion#testsys). Lo veremos con más detalle [en la sección correspondiente](http:forja.guadalinex.org/webs/guadalinexv6/doku.php?id=integracion_continua_buildbot).

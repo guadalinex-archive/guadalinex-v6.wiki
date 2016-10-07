@@ -4,7 +4,7 @@
 Este manual se publica bajo las condiciones especificadas en la licencia **Creative Commons** *Reconocimiento-Compartir bajo la misma licencia 3.0* cuyas texto completo puede leerse en el 
 [sitio web de Creative Commons](http:creativecommons.org/licenses/by-sa/3.0/deed.es)
 
-{:creative_commons_by_sa.png|}}
+<img src="/guadalinex-archive/guadalinex-v6/wiki/media//creative_commons_by_sa.png" />
 
 
  0- PRESENTACIÓN. 
