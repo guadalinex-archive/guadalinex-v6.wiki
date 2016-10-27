@@ -1,0 +1,3 @@
+indice
+
+<a href="./manual-7-_como_manejo_y_organizo_mis_archivos_y_carpetas_-entorno_de_trabajo_del_administrador_de_archivos_file_roller" class="wikilink1" title="manual:7-_como_manejo_y_organizo_mis_archivos_y_carpetas_:entorno_de_trabajo_del_administrador_de_archivos_file_roller">entorno_de_trabajo_del_administrador_de_archivos_file_roller</a>

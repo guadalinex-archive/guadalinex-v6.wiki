@@ -1,0 +1,3 @@
+El entorno de trabajo de nuestra hoja de cálculo se refiere al conjunto de herramientas que te ofrece el programa, para que puedas introducir tus datos en las celdas y puedas modificarlos respecto a tus gustos y realizar las operaciones matemáticas que necesites.
+
+Al igual que ocurre en nuestro procesador de textos, todas estas herramientas se distribuyen en barras colocadas en la parte superior de la hoja de cálculo, y como podrás comprobar a continuación, son las mismas barras que ya te explicamos en el apartado del procesador de textos, excepto la barra de fórmulas, que es una herramienta exclusiva de las hojas de cálculo:

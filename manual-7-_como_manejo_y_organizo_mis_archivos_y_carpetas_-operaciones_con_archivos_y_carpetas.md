@@ -1,0 +1,3 @@
+-   Crear, copiar, cortar, mover, pegar, eliminar, buscar, seleccionar, enviar a, cambiar el nombre, crear enlaces, …
+
+
