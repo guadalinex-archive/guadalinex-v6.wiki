@@ -45,72 +45,17 @@ Por cada versión, se pasarán las pruebas definidas en <a href="./test_de_calid
 | /tmp                                                           | NO         | NO         | NO         | NO         | NO         | NO         |
 | resolv.conf                                                    | NO         | NO         | NO         | NO         | NO         | NO         |
 
-Pruebas de usuario
-07/05/2009
-15/05/2009
-29/05/2009
-09/06/2009
-11/06/2009
-24/06/2009
-¿ El usuario de instalación se ha creado correctamente ?
-SI
-SI
-SI
-SI
-SI
-SI
-¿ Puede iniciar sesión y acceder a su directorio personal ?
-SI
-SI
-SI
-SI
-SI
-SI
-¿ Tiene el usuario creado permisos de administración ?
-SI
-SI
-SI
-SI
-SI
-SI
-¿ Sobra algún usuario ?
-NO
-NO
-NO
-NO
-NO
-NO
-Caso de haber conservado la partición /home de una versión previa:
-ver siguientes
-¿ Se han conservado los directorios de usuario y su contenido?
-SI
-SI
-SI
-SI
-SI
-SI
-¿ Conserva su configuración de escritorio ?
-SI
-SI
-SI
-SI
-SI
-SI
-¿ Observa un comportamiento anómalo de alguna de las aplicaciones que utilizaba en la versión previa?
-NO
-NO
-NO
-NO
-NO
-NO
-¿ Son correctos los requerimientos mínimos de hardware especificados ?
-SI
-SI
-SI
-SI
-SI
-SI
-
+| Pruebas de usuario | 07/05/2009 | 15/05/2009 | 29/05/2009 | 09/06/2009 | 11/06/2009 | 24/06/2009 |
+|--------------------|------------|------------|------------|------------|------------|------------|
+| ¿ El usuario de instalación se ha creado correctamente ? |SI  |SI  |SI  |SI  |SI  |SI  |
+| ¿ Puede iniciar sesión y acceder a su directorio personal ? |SI  |SI  |SI  |SI  |SI  |SI  |
+| ¿ Tiene el usuario creado permisos de administración ? |SI  |SI |SI  | SI |SI  |SI  |
+| ¿ Sobra algún usuario ?  |NO  |NO |NO |NO |NO |NO |
+| Caso de haber conservado la partición /home de una versión previa:| ver siguientes ||||||
+| ¿ Se han conservado los directorios de usuario y su contenido? |SI  | SI | SI| SI |SI |SI |
+| ¿ Conserva su configuración de escritorio ? |SI  | SI | SI| SI |SI|SI |
+| ¿ Observa un comportamiento anómalo de alguna de las aplicaciones que utilizaba en la versión previa? |NO | NO |NO | NO |NO|NO|
+| ¿ Son correctos los requerimientos mínimos de hardware especificados ? |SI  | SI | SI| SI |SI|SI |
 ### <a href="" id="escritorio">Escritorio</a>
 
 | Pruebas                                                                                                            | 06/05/2009                                                                                                                                                               | 15/05/2009                                                                                                                                                               | 29/05/2009 | 09/06/2009                                                                                                                                                               | 11/06/2009                                                                                                                                                               | 24/06/2009                                                                                                                                                               |
