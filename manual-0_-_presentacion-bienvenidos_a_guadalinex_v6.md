@@ -1,3 +1,5 @@
+[[include:manual-indice]]
+
 <a href="" id="bienvenidos_a_guadalinex_v.6">Bienvenidos a Guadalinex V.6</a>
 =============================================================================
 
